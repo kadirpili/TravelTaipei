@@ -164,6 +164,7 @@ export function filterAndSortPlaces(
         .replace(/digntaifung/g, 'din tai fung')
         .replace(/dintaifung/g, 'din tai fung')
         .replace(/ottoya/g, 'ootoya')
+        .replace(/cofee|coffe/g, 'coffee')
         .replace(/noughut|noughet|nugat/g, 'nougat')
         .replace(/snakcs|snaks/g, 'snacks')
         .replace(/taizhong/g, 'taichung');
@@ -184,6 +185,7 @@ export function filterAndSortPlaces(
           'the',
           'of',
           'and',
+          'add',
           'в',
           'на',
           'у',
