@@ -2367,6 +2367,33 @@ export const PLACES_DATA: PlaceItem[] = [
       'Breakfast Snack',
     ],
   },
+  {
+    id: 'baishawan-beach',
+    name: 'Baishawan Beach (North Coast)',
+    chineseName: '白沙灣海水浴場',
+    macroCategory: 'sights',
+    subCategory: 'Parks & Nature',
+    district: 'Shimen',
+    city: 'New Taipei',
+    lat: 25.2836,
+    lng: 121.5197,
+    overview: 'Scenic 1km crescent of bright white shell-sand on Taiwan’s North Coast near Shimen. Gorgeous in winter for moody ocean walks, photography, and pairing with Qianshuiwan seaside cafés or Tamsui Old Street sunset.',
+    googleMapsUrl: 'https://maps.google.com/?q=Baishawan+Beach+New+Taipei+City',
+    mrtStation: 'Tamsui Station (Red Line) + Bus 862/863 daily (or Bus 716 weekends only Nov–Apr)',
+    priceTier: 'Free',
+    recommendedDuration: '1–2 hours',
+    insiderTip: 'In December/January expect strong cool ocean winds (15–20°C, bring a windproof jacket & closed shoes — no swimming). Note: Tourist Shuttle 716 only runs Sat–Sun Nov–Apr; on weekdays take Bus 862 or 863 from MRT Tamsui.',
+    featured: true,
+    tags: [
+      'Baishawan',
+      'Beach',
+      'North Coast',
+      '白沙灣',
+      'Tamsui',
+      'Ocean Walk',
+      'Seaside Cafes',
+    ],
+  },
 ];
 
 export const CURATED_ITINERARIES: CuratedItinerary[] = [
