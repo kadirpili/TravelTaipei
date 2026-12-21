@@ -2422,6 +2422,521 @@ export const PLACES_DATA: PlaceItem[] = [
 
 export const CURATED_ITINERARIES: CuratedItinerary[] = [
   {
+    id: 'trip-day-01-dec-22',
+    title: 'Tue Dec 22: Easy Xinyi Welcome, Capybaras & Mayur',
+    subtitle: 'Home breakfast, Songshan Park, Capybara House, OOTOYA lunch, Xinyi lights & Mayur 101 dinner.',
+    duration: 'Dec 22 (Day 1)',
+    bestFor: 'Starting from Yixian Rd · Walkable Xinyi',
+    themeColor: '#C2410C',
+    stops: [
+      {
+        timeOfDay: '08:30 AM · Breakfast at Home',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Drip coffee + ChiaTe Pineapple Cakes & fresh fruit (or grab a flaky danbing & 1:8 thick soy milk from Yes me 30m away in Lane 42).',
+      },
+      {
+        timeOfDay: '10:30 AM · Morning Culture',
+        placeId: 'songshan-cultural-park',
+        activityNote: 'Stroll the Golden Pin Design Exhibition & creative warehouses.',
+      },
+      {
+        timeOfDay: '12:15 PM · Lunch Outside',
+        placeId: 'ootoya-unipresident',
+        activityNote: 'Wholesome Japanese teishoku set meal at OOTOYA (Taipei City Hall / Uni-Ustyle B2) with unlimited rice & miso soup.',
+      },
+      {
+        timeOfDay: '02:30 PM · Capybara Break',
+        placeId: 'capybara-house-xinyi',
+        activityNote: '5-min walk from home behind Taipei Dome — coffee, garden courtyard & complimentary grass to feed the capybaras.',
+      },
+      {
+        timeOfDay: '05:30 PM · Christmas Lights',
+        placeId: 'xinyi-district',
+        activityNote: 'See the Xinyi Christmas light installations around Bellavita Atrium & Xiangti Avenue.',
+      },
+      {
+        timeOfDay: '07:00 PM · Dinner Outside',
+        placeId: 'mayur-indian-kitchen-101',
+        activityNote: 'Butter chicken, tandoori & hot garlic naan at Mayur MIK-1 on Keelung Rd (5 min from home & Taipei 101).',
+      },
+      {
+        timeOfDay: '09:00 PM · Recovery',
+        placeId: 'six-star-foot-massage',
+        activityNote: 'Optional 60-min foot reflexology & herbal soak at 6 Star City Hall (open until 01:00 AM, 9-min walk home).',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-02-dec-23',
+    title: 'Wed Dec 23: Yongkang St & Da’an Foodie Loop',
+    subtitle: 'Warmed nougat crackers at home, Din Tai Fung lunch, Daan Forest Park, guava coffee & Miznon/Kanpai.',
+    duration: 'Dec 23 (Day 2)',
+    bestFor: 'Foodies, Tea & Coffee Hoppers',
+    themeColor: '#0F766E',
+    stops: [
+      {
+        timeOfDay: '08:30 AM · Breakfast at Home',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Scallion & Coffee Nougat Crackers (warmed 5–8 sec in the microwave!) + hot oolong tea.',
+      },
+      {
+        timeOfDay: '11:45 AM · Lunch Outside',
+        placeId: 'din-tai-fung-xinsheng',
+        activityNote: '18-fold pork & loofah-shrimp soup dumplings at Din Tai Fung Xinsheng Flagship.',
+      },
+      {
+        timeOfDay: '01:30 PM · Stroll & Snacks',
+        placeId: 'saint-peter-nougat-yongkang',
+        activityNote: 'Explore Yongkang Street and stock up on Saint Peter / Laetitia Coffee & Scallion Nougat Crackers for home.',
+      },
+      {
+        timeOfDay: '03:00 PM · Park & Coffee',
+        placeId: 'barista-ray-coffee',
+        activityNote: 'Walk Daan Forest Park, then grab a signature Taiwanese Guava Iced Americano at Barista Ray (or tea at Wistaria).',
+      },
+      {
+        timeOfDay: '06:30 PM · Dinner Outside',
+        placeId: 'miznon-taipei',
+        activityNote: 'Israeli pita street food at Miznon Taipei (or book the 8 PM toast at Kanpai Yakiniku Main Shop).',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-03-dec-24',
+    title: 'Thu Dec 24 (Xmas Eve): Taipei 101 & DIY Crafts',
+    subtitle: 'Costco breakfast at home, Eslite Maker Village DIY, Zhuji lunch, Chun Shui Tang & Fujin Tree dinner.',
+    duration: 'Dec 24 (Day 3)',
+    bestFor: 'Christmas Eve · Hands-On DIY & 101',
+    themeColor: '#B45309',
+    stops: [
+      {
+        timeOfDay: '08:30 AM · Breakfast at Home',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Costco bakery croissant + eggs + drip coffee at home on Yixian Rd.',
+      },
+      {
+        timeOfDay: '10:30 AM · Morning DIY',
+        placeId: 'songshan-cultural-park',
+        activityNote: 'Eslite Songyan Maker Village (glass blowing, rug tufting or pottery DIY) or Wooderful Life wooden music box.',
+      },
+      {
+        timeOfDay: '12:30 PM · Lunch Outside',
+        placeId: 'zhuji-dumplings',
+        activityNote: 'Soup dumplings, crispy beef pies & porridge at Zhuji / Jhuji (Xinyi A13).',
+      },
+      {
+        timeOfDay: '02:30 PM · Bubble Tea Ritual',
+        placeId: 'chun-shui-tang-xinyi',
+        activityNote: 'Original 1987 Pearl Milk Tea (or Boba DIY workshop) at Chun Shui Tang Xinyi A9.',
+      },
+      {
+        timeOfDay: '04:30 PM · Taipei 101',
+        placeId: 'taipei-101',
+        activityNote: 'Holiday shopping & pick up Sugar & Spice soft milk/matcha nougat at B1.',
+      },
+      {
+        timeOfDay: '06:45 PM · Dinner Outside',
+        placeId: 'fujin-tree-101',
+        activityNote: 'Christmas Eve dinner at Fujin Tree Taiwanese Cuisine & Champagne 101 (or BaganHood Vegan Bistro).',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-04-dec-25',
+    title: 'Fri Dec 25 (Xmas Day): Dadaocheng, Knife Therapy & Q Square',
+    subtitle: 'Nougat & Zhen Fang toast at home, Dihua tea roasting, Knife Massage, Pier 5 sunset & Haidilao.',
+    duration: 'Dec 25 (Day 4)',
+    bestFor: 'Heritage, Tea & Unique Wellness',
+    themeColor: '#9A3412',
+    stops: [
+      {
+        timeOfDay: '08:30 AM · Breakfast at Home',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Soft milk & matcha nougat + charcoal-grilled pork toast grabbed from Zhen Fang to enjoy at home.',
+      },
+      {
+        timeOfDay: '10:30 AM · Heritage & Tea',
+        placeId: 'dihua-street',
+        activityNote: 'Dihua Street historic walk + 1890 Wang Tea charcoal-roasting room tour & tasting.',
+      },
+      {
+        timeOfDay: '12:30 PM · Lunch Outside',
+        placeId: 'changs-halal-beef-noodle',
+        activityNote: 'Classic Taiwanese braised beef noodle soup at Chang’s (or Moon Moon Food on Jinan Rd).',
+      },
+      {
+        timeOfDay: '02:30 PM · Knife Therapy',
+        placeId: 'taipei-knife-massage',
+        activityNote: 'Try ancient Dao Liao Knife Massage at Taipei City Mall Exit Y16 (blunted steel cleavers, walk-ins welcome).',
+      },
+      {
+        timeOfDay: '04:30 PM · Pier 5 Sunset',
+        placeId: 'dadaocheng-wharf',
+        activityNote: 'Holiday sunset DJs & riverside containers at Dadaocheng Wharf Pier 5.',
+      },
+      {
+        timeOfDay: '07:00 PM · Dinner Outside',
+        placeId: 'haidilao-q-square',
+        activityNote: 'Warm up with 4-broth hot pot at Haidilao Q Square (or Hai Jiu Penghu Seafood).',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-05-dec-26',
+    title: 'Sat Dec 26: Capybara Knight & Banqiao Christmasland',
+    subtitle: 'Direct Blue Line to Tucheng capybara cafe, Banqiao lunch, Christmasland 3D laser show & teppanyaki.',
+    duration: 'Dec 26 (Day 5)',
+    bestFor: 'Capybaras · Final Week of Christmasland',
+    themeColor: '#1D4ED8',
+    stops: [
+      {
+        timeOfDay: '08:30 AM · Breakfast at Home',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Warm thick soy milk from Yes me + ChiaTe Fenghuangsu (salted egg-yolk pineapple cake).',
+      },
+      {
+        timeOfDay: '10:30 AM · Capybara Café',
+        placeId: 'capybara-knight-cafe',
+        activityNote: 'Direct Blue Line MRT from City Hall to Haishan (BL04) — feed capybaras & try Capybara-yaki waffles.',
+      },
+      {
+        timeOfDay: '01:00 PM · Lunch Outside',
+        placeId: 'nextdoor-brunch-banqiao',
+        activityNote: 'Hearty brunch at NextDoor Banqiao (or Oh my! Yakiyan Banqiao Wenhua).',
+      },
+      {
+        timeOfDay: '05:00 PM · Christmasland',
+        placeId: 'google-tpkd-office',
+        activityNote: 'Walk New Taipei City Christmasland (Banqiao Station Plaza — ends Dec 28!) for Kanahei lights & 3D laser show.',
+      },
+      {
+        timeOfDay: '07:30 PM · Dinner Outside',
+        placeId: 'chamonix-banqiao',
+        activityNote: 'Teppanyaki dinner at Chamonix Banqiao Minsheng (or Lukas Tree French Bistro).',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-06-dec-27',
+    title: 'Sun Dec 27: Shifen, Golden Waterfall & Jiufen Lanterns',
+    subtitle: 'Packed nougat snacks for the ride, sky lanterns, waterfall coast, Jiufen sunset & Aunt Su’s dinner.',
+    duration: 'Dec 27 (Day 6)',
+    bestFor: 'Classic Northeast Coast Day Trip',
+    themeColor: '#7C2D12',
+    stops: [
+      {
+        timeOfDay: '08:00 AM · Breakfast at Home',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Quick coffee, banana & nougat crackers at home (pack extra crackers for the train/bus).',
+      },
+      {
+        timeOfDay: '10:00 AM · Sky Lanterns',
+        placeId: 'shifen-old-street',
+        activityNote: 'Release a sky lantern on the railway tracks and grab local street bites for lunch.',
+      },
+      {
+        timeOfDay: '01:00 PM · Waterfall',
+        placeId: 'shifen-waterfall',
+        activityNote: 'Walk the easy bridge trail to Taiwan’s widest curtain waterfall.',
+      },
+      {
+        timeOfDay: '03:00 PM · Coastal View',
+        placeId: 'golden-waterfall-yinyang-sea',
+        activityNote: 'Photo stop at Golden Waterfall & Yin Yang Sea along the mountain road.',
+      },
+      {
+        timeOfDay: '04:30 PM · Dusk Lanterns',
+        placeId: 'jiufen-old-street',
+        activityNote: 'Taro balls & cliffside tea houses as the red lanterns turn on over the ocean.',
+      },
+      {
+        timeOfDay: '08:00 PM · Dinner Outside',
+        placeId: 'aunt-sus-pizza',
+        activityNote: 'Back in Taipei for Aunt Su’s crispy fried chicken & deep-pan pizza (or Dubu House Songshan).',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-07-dec-28',
+    title: 'Mon Dec 28: Shilin DIY Baking, Youmeca & Raohe Market',
+    subtitle: 'Pastry at home, Kuo Yuan Ye pineapple cake DIY, Youmeca lunch & Raohe Night Market dinner.',
+    duration: 'Dec 28 (Day 7)',
+    bestFor: 'DIY Baking & Night Market Classics',
+    themeColor: '#0E7490',
+    stops: [
+      {
+        timeOfDay: '08:30 AM · Breakfast at Home',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Rain Man Boulangerie pastry + Japanese pour-over drip coffee at home.',
+      },
+      {
+        timeOfDay: '10:30 AM · Morning DIY',
+        placeId: 'bremen-tea-house',
+        activityNote: 'Morning trip to Shilin for Kuo Yuan Ye Pastry Museum DIY pineapple cake baking class, then Bremen Tea House or Greek - Go! nearby.',
+      },
+      {
+        timeOfDay: '01:00 PM · Lunch Outside',
+        placeId: 'youmeca-restaurant',
+        activityNote: 'Head back to East District for YOUMECA Restaurant & Japanese Brunch (Zhongxiao Flagship).',
+      },
+      {
+        timeOfDay: '04:00 PM · Holiday Lights',
+        placeId: 'haidilao-qingcheng',
+        activityNote: 'Afternoon stroll around Xinzhongshan Linear Park holiday lights (or Home.焙小日子 cake DIY studio).',
+      },
+      {
+        timeOfDay: '06:30 PM · Dinner Outside',
+        placeId: 'raohe-night-market',
+        activityNote: 'Michelin Black Pepper Pork Bun, fresh papaya milk & street food feast at Raohe Street Night Market. (Maokong Gondola is closed Mondays.)',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-08-dec-29',
+    title: 'Tue Dec 29: Maokong Crystal Gondola & Tea Terraces',
+    subtitle: 'Fuhang-style breakfast at home, Da’an lunch, Taipei Zoo, Maokong glass gondola & mountain dinner.',
+    duration: 'Dec 29 (Day 8)',
+    bestFor: 'Tea Drinking & Mountain Views',
+    themeColor: '#15803D',
+    stops: [
+      {
+        timeOfDay: '08:30 AM · Breakfast at Home',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Fuhang-style grab-and-go fantuan rice roll / shaobing flatbread + warm soy milk at home.',
+      },
+      {
+        timeOfDay: '12:00 PM · Lunch Outside',
+        placeId: 'toasteria-cafe',
+        activityNote: 'Mediterranean lunch at TOASTERiA CAFE (or Nanshan Teppanyaki Zhongxiao Yanji).',
+      },
+      {
+        timeOfDay: '02:00 PM · Wildlife',
+        placeId: 'taipei-zoo',
+        activityNote: 'Optional afternoon visit to the Giant Panda House before taking the gondola up.',
+      },
+      {
+        timeOfDay: '04:15 PM · Tea & Sunset',
+        placeId: 'maokong-camphor-trail-teahouses',
+        activityNote: 'Ride the Crystal Cabin glass-floor gondola to Maokong for Tieguanyin oolong tea overlooking Taipei 101.',
+      },
+      {
+        timeOfDay: '06:45 PM · Dinner Outside',
+        placeId: 'haidilao-breeze-nanshan',
+        activityNote: 'Tea-oil noodles up in Maokong, or return to Xinyi for Haidilao Breeze NanShan.',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-09-dec-30',
+    title: 'Wed Dec 30: Ximending, Bubble Shampoo & Gongguan Lights',
+    subtitle: 'Yes me radish cake at home, seated shampoo spa, Calcutta/Ximen lunch, Water Park lights & tacos.',
+    duration: 'Dec 30 (Day 9)',
+    bestFor: 'Neon Streets & Light Festival',
+    themeColor: '#6D28D9',
+    stops: [
+      {
+        timeOfDay: '08:30 AM · Breakfast at Home',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Yes me handmade radish cake & crispy egg crepe brought home with hot tea.',
+      },
+      {
+        timeOfDay: '10:30 AM · Ximending Fun',
+        placeId: 'ximending',
+        activityNote: 'Explore Ximending pedestrian alleys & try a Taiwanese Seated Bubble Shampoo (台式坐洗) with foam sculpture.',
+      },
+      {
+        timeOfDay: '12:30 PM · Lunch Outside',
+        placeId: 'calcutta-indian-food',
+        activityNote: 'Butter chicken, palak paneer & garlic naan at Calcutta Indian Food (or Haidilao Ximen).',
+      },
+      {
+        timeOfDay: '04:30 PM · Light Festival',
+        placeId: 'gongguan',
+        activityNote: 'Walk NTU & Gongguan Christmas Season — Taipei Water Park Light Festival (ends Dec 31).',
+      },
+      {
+        timeOfDay: '07:00 PM · Dinner Outside',
+        placeId: 'pang-taqueria',
+        activityNote: 'Craft tacos at Pàng Taqueria (or Second Floor Cafe NTNU). Bonus: catch the Jolin Tsai concert buzz outside Taipei Dome.',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-10-dec-31',
+    title: 'Thu Dec 31 (NYE): Taipei 101 Fireworks & City Hall Concert',
+    subtitle: 'Zero taxis needed! Relaxed Xinyi day, Din Tai Fung 101 lunch, early hot pot & midnight fireworks.',
+    duration: 'Dec 31 (Day 10)',
+    bestFor: 'New Year’s Eve Peak · Walk Home!',
+    themeColor: '#DC2626',
+    stops: [
+      {
+        timeOfDay: '09:00 AM · Breakfast at Home',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'YOUMECA Japanese roll cake + coffee + ChiaTe pineapple cakes at home.',
+      },
+      {
+        timeOfDay: '10:45 AM · Calm Morning',
+        placeId: 'hermits-hut',
+        activityNote: 'Quiet morning gongfu tea at Hermit’s Hut (6 min from home) or coffee at Brownies Cafe.',
+      },
+      {
+        timeOfDay: '12:00 PM · Lunch Outside',
+        placeId: 'din-tai-fung-101',
+        activityNote: 'Go early for soup dumplings at Din Tai Fung Taipei 101 before NYE evening crowds.',
+      },
+      {
+        timeOfDay: '02:30 PM · Soundchecks',
+        placeId: 'xinyi-district',
+        activityNote: 'Watch free afternoon artist soundchecks on Taipei City Hall Civic Plaza (13:00–17:00).',
+      },
+      {
+        timeOfDay: '05:30 PM · Early NYE Dinner',
+        placeId: 'zhujian-hotpot',
+        activityNote: 'Early dinner at Jhujian / Zhujian Stone Hot Pot (or Twozzim Korean Braised Chicken) before street closures.',
+      },
+      {
+        timeOfDay: '10:30 PM · Countdown & Fireworks',
+        placeId: 'sun-yat-sen-memorial',
+        activityNote: 'Stand upwind at Sun Yat-Sen Memorial Hall (or Songshan Park) for the 6-minute midnight Taipei 101 fireworks, then walk 10 min home!',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-11-jan-01',
+    title: 'Fri Jan 1 (New Year’s Day): Slow Brunch & Shrimp Fishing',
+    subtitle: 'Late home brunch, Museum 50 Coffee, TRIPLE T lunch, indoor shrimp fishing & Zhongshan izakaya.',
+    duration: 'Jan 1 (Day 11)',
+    bestFor: 'Easy Recovery & Local Nightlife',
+    themeColor: '#047857',
+    stops: [
+      {
+        timeOfDay: '10:00 AM · Breakfast at Home',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Lazy New Year’s morning brunch: Costco croissants, eggs, fruit, coffee & leftover nougat.',
+      },
+      {
+        timeOfDay: '12:30 PM · Lunch Outside',
+        placeId: 'triple-t-burger',
+        activityNote: 'Juicy burger & dessert at TRIPLE T Xinyi (or Seoraksan Korean Cuisine).',
+      },
+      {
+        timeOfDay: '02:30 PM · Retro Coffee',
+        placeId: 'museum-50-coffee',
+        activityNote: 'Siphon coffee surrounded by 1950s–60s Taiwanese vintage toys and collectibles.',
+      },
+      {
+        timeOfDay: '04:30 PM · Shrimp Fishing',
+        placeId: 'xin-chao-shrimp-fishing',
+        activityNote: 'Catch giant freshwater prawns indoors at Quan Jia Le & salt-grill them right on-site!',
+      },
+      {
+        timeOfDay: '07:30 PM · Dinner Outside',
+        placeId: 'li-jun-izakaya',
+        activityNote: 'Yakitori & skewers at Li Jun Izakaya (or Yamato Japanese Restaurant in Zhongshan).',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-12-jan-02',
+    title: 'Sat Jan 2: Taichung Day Trip — Lihpao Land Resort',
+    subtitle: 'Early home coffee + packed nougat, HSR to Taichung, Lihpao Land rides, outlet lunch & evening return.',
+    duration: 'Jan 2 (Day 12)',
+    bestFor: 'Theme Park & High-Speed Rail Adventure',
+    themeColor: '#BE185D',
+    stops: [
+      {
+        timeOfDay: '07:30 AM · Breakfast at Home',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Early coffee + ChiaTe & Saint Peter nougat crackers packed for the HSR ride to Taichung.',
+      },
+      {
+        timeOfDay: '10:00 AM · Theme Park & Lunch',
+        placeId: 'lihpao-land-taichung',
+        activityNote: 'Lihpao Land Resort (Discovery World, Sky Dream Ferris Wheel) & lunch inside Lihpao Outlet Mall.',
+      },
+      {
+        timeOfDay: '07:30 PM · Dinner Outside',
+        placeId: 'dubu-house-breeze-station',
+        activityNote: 'Return to Taipei Main Station for comforting Korean tofu stew at Dubu House Breeze (or Hachiyo Izakaya Songshan).',
+      },
+      {
+        timeOfDay: '09:15 PM · Post-Park Recovery',
+        placeId: 'six-star-foot-massage',
+        activityNote: 'Optional 60-min foot massage near City Hall (9-min walk home) to recover after a full day at Lihpao Land.',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-13-jan-03',
+    title: 'Sun Jan 3: Yangmingshan, Beitou & Tamsui Sunset',
+    subtitle: 'Yes me breakfast at home, volcanic trails, hot springs, Tamsui waterfront sunset & Shabu Ong dinner.',
+    duration: 'Jan 3 (Day 13)',
+    bestFor: 'Volcanoes, Hot Springs & Coastal Sunset',
+    themeColor: '#0369A1',
+    stops: [
+      {
+        timeOfDay: '08:00 AM · Breakfast at Home',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Yes me crispy danbing & thick 1:8 soy milk brought home before heading north.',
+      },
+      {
+        timeOfDay: '09:30 AM · Volcanic Park',
+        placeId: 'yangmingshan-np',
+        activityNote: 'Steaming fumaroles at Xiaoyoukeng & rolling meadows at Qingtiangang.',
+      },
+      {
+        timeOfDay: '12:30 PM · Lunch & Hot Springs',
+        placeId: 'beitou-thermal-valley',
+        activityNote: 'Explore jade-green steaming Thermal Valley in Beitou & grab local lunch (or head to TienFood Japanese Curry).',
+      },
+      {
+        timeOfDay: '04:00 PM · Estuary Sunset',
+        placeId: 'tamsui',
+        activityNote: 'Walk Tamsui Old Street & Fisherman’s Wharf for sunset over the Taiwan Strait.',
+      },
+      {
+        timeOfDay: '07:00 PM · Dinner Outside',
+        placeId: 'shabu-ong',
+        activityNote: 'Hot pot at Shabu Ong (Da’an) or Chan Chi Hotpot (Xinzhuang) — final night of Xinyi Christmas Lights!',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-14-jan-04',
+    title: 'Mon Jan 4: Tea, Souvenir Stock-Up & Farewell Feast',
+    subtitle: 'Finish favorite snacks at home, Costco/cat café, Kai Men Cha Dang lunch, ChiaTe run & Kanpai Classic.',
+    duration: 'Jan 4 (Day 14)',
+    bestFor: 'Relaxed Finale & Souvenirs',
+    themeColor: '#4338CA',
+    stops: [
+      {
+        timeOfDay: '08:30 AM · Breakfast at Home',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Finish your favorites: warmed Saint Peter Coffee Nougat Crackers, ChiaTe Pineapple Cake & coffee/tea.',
+      },
+      {
+        timeOfDay: '10:30 AM · Morning Relax',
+        placeId: 'meow-house-cat-cafe',
+        activityNote: 'Cozy morning at Meow House Halfway Cat Cafe + Meet Fresh desserts at Syntrend nearby.',
+      },
+      {
+        timeOfDay: '12:30 PM · Lunch Outside',
+        placeId: 'kai-men-cha-dang',
+        activityNote: 'Artisan oolong tea & light savory bites at Kai Men Cha Dang in Minsheng Community (or Madras Magic Indian).',
+      },
+      {
+        timeOfDay: '02:30 PM · Souvenir Run',
+        placeId: 'chiate-bakery-pineapple',
+        activityNote: 'Final gift-box stock-up at ChiaTe Bakery (Songshan) & Costco Neihu bulk snacks if needed.',
+      },
+      {
+        timeOfDay: '06:30 PM · Farewell Dinner',
+        placeId: 'kanpai-classic-xinyi',
+        activityNote: 'Celebratory farewell dinner at Kanpai Classic Xinyi (or Eatogether Xinyi Buffet).',
+      },
+    ],
+  },
+  {
     id: 'day-1-xinyi-icons',
     title: 'Day 1: Xinyi Design, Taipei 101 & Elephant Mountain Sunset',
     subtitle: 'Creative parks, Michelin soup dumplings, and Taipei’s signature golden-hour skyline hike.',

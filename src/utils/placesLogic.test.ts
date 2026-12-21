@@ -18,7 +18,7 @@ import {
 } from './placesLogic';
 import { buildOfflineSnapshot, latLngToTileXYZ } from './offlineCache';
 import { getPlaceImageUrl } from './placeImages';
-import { getLocalizedPlaceText, PLACE_TRANSLATIONS_RU } from '../data/translationsRu';
+import { getLocalizedItineraries, getLocalizedPlaceText, PLACE_TRANSLATIONS_RU } from '../data/translationsRu';
 import { BOOKABLE_TOURS } from '../data/toursData';
 import { filterMustTrySnacks, MUST_TRY_SNACKS } from '../data/snacksData';
 import { FESTIVE_EVENTS, filterFestiveEvents } from '../data/eventsData';
@@ -661,6 +661,27 @@ test('Capybara coffee shops (Capybara Knight & Capybara House Xinyi) exist and m
       res.some((p) => p.id === 'capybara-knight-cafe' || p.id === 'capybara-house-xinyi'),
       `Expected capybara place to match query "${query}"`
     );
+  }
+});
+
+test('saved 14-day itinerary (Dec 22 – Jan 4) exists in EN and RU, starts at home, and references valid placeIds', () => {
+  const validIds = new Set(PLACES_DATA.map((p) => p.id));
+  const enDays = CURATED_ITINERARIES.filter((it) => it.id.startsWith('trip-day-'));
+  const ruDays = getLocalizedItineraries('ru').filter((it) => it.id.startsWith('trip-day-'));
+
+  assert.equal(enDays.length, 14, 'Expected 14 saved trip days in English');
+  assert.equal(ruDays.length, 14, 'Expected 14 saved trip days in Russian');
+
+  for (let i = 0; i < 14; i++) {
+    assert.equal(enDays[i].id, ruDays[i].id);
+    assert.equal(enDays[i].stops[0].placeId, 'my-stay-xinyi-brownies');
+    assert.equal(ruDays[i].stops[0].placeId, 'my-stay-xinyi-brownies');
+    for (const stop of enDays[i].stops) {
+      assert.ok(validIds.has(stop.placeId), `EN ${enDays[i].id} missing ${stop.placeId}`);
+    }
+    for (const stop of ruDays[i].stops) {
+      assert.ok(validIds.has(stop.placeId), `RU ${ruDays[i].id} missing ${stop.placeId}`);
+    }
   }
 });
 

@@ -1461,6 +1461,521 @@ export const PLACE_TRANSLATIONS_RU: Record<string, PlaceTranslationRu> = {
 
 export const ITINERARIES_RU: CuratedItinerary[] = [
   {
+    id: 'trip-day-01-dec-22',
+    title: 'Вт 22 дек: Знакомство с Синьи, капибары и Mayur',
+    subtitle: 'Завтрак дома, парк Суншань, Capybara House, обед OOTOYA, огни Синьи и ужин в Mayur 101.',
+    duration: '22 дек (День 1)',
+    bestFor: 'Старт с Yixian Rd · Всё пешком по Синьи',
+    themeColor: '#C2410C',
+    stops: [
+      {
+        timeOfDay: '08:30 · Завтрак дома',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Фильтр-кофе + ананасовые пирожные ChiaTe и фрукты (или хрустящий даньбин и соевое молоко 1:8 из Yes me в 30 м в переулке).',
+      },
+      {
+        timeOfDay: '10:30 · Прогулка и дизайн',
+        placeId: 'songshan-cultural-park',
+        activityNote: 'Выставка дизайна Golden Pin и креативные павильоны парка Суншань.',
+      },
+      {
+        timeOfDay: '12:15 · Обед вне дома',
+        placeId: 'ootoya-unipresident',
+        activityNote: 'Японский домашний сет тэйсёку в OOTOYA (Taipei City Hall / Uni-Ustyle B2) с безлимитным рисом и мисо-супом.',
+      },
+      {
+        timeOfDay: '14:30 · Кафе с капибарами',
+        placeId: 'capybara-house-xinyi',
+        activityNote: '5 минут пешком от дома за Taipei Dome — кофе, дворик и бесплатная трава для кормления капибар.',
+      },
+      {
+        timeOfDay: '17:30 · Рождественские огни',
+        placeId: 'xinyi-district',
+        activityNote: 'Праздничная иллюминация Синьи у Bellavita Atrium и на аллее Xiangti.',
+      },
+      {
+        timeOfDay: '19:00 · Ужин вне дома',
+        placeId: 'mayur-indian-kitchen-101',
+        activityNote: 'Баттер чикен, тандури и горячий чесночный наан в Mayur MIK-1 на Keelung Rd (5 мин от дома и 101).',
+      },
+      {
+        timeOfDay: '21:00 · Отдых',
+        placeId: 'six-star-foot-massage',
+        activityNote: 'По желанию — 60-минутный массаж стоп и травяная ванночка в 6 Star City Hall (до 01:00 ночи, 9 мин пешком).',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-02-dec-23',
+    title: 'Ср 23 дек: Улица Юнкан и гастро-район Даань',
+    subtitle: 'Тёплые нуга-крекеры дома, обед в Din Tai Fung, парк Даань, кофе с гуавой и ужин в Miznon/Kanpai.',
+    duration: '23 дек (День 2)',
+    bestFor: 'Гурманы, чай и кофейни',
+    themeColor: '#0F766E',
+    stops: [
+      {
+        timeOfDay: '08:30 · Завтрак дома',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Луковые и кофейные нуга-крекеры (подогрейте 5–8 сек в микроволновке!) + горячий улун.',
+      },
+      {
+        timeOfDay: '11:45 · Обед вне дома',
+        placeId: 'din-tai-fung-xinsheng',
+        activityNote: 'Знаменитые сяолунбао с 18 защипами во флагманском Din Tai Fung Xinsheng.',
+      },
+      {
+        timeOfDay: '13:30 · Прогулка и снеки',
+        placeId: 'saint-peter-nougat-yongkang',
+        activityNote: 'Прогулка по улице Юнкан и закупка кофейных/луковых нуга-крекеров Saint Peter и Laetitia домой.',
+      },
+      {
+        timeOfDay: '15:00 · Парк и кофе',
+        placeId: 'barista-ray-coffee',
+        activityNote: 'Лесопарк Даань, затем фирменный холодный американо с гуавой в Barista Ray (или чай в Wistaria).',
+      },
+      {
+        timeOfDay: '18:30 · Ужин вне дома',
+        placeId: 'miznon-taipei',
+        activityNote: 'Уличная средиземноморская кухня в пите в Miznon Taipei (или якинику в Kanpai Main Shop).',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-03-dec-24',
+    title: 'Чт 24 дек (Сочельник): Тайбэй 101 и мастер-классы DIY',
+    subtitle: 'Завтрак из Costco дома, мастер-классы в Eslite Songyan, обед Zhuji, Chun Shui Tang и ужин Fujin Tree.',
+    duration: '24 дек (День 3)',
+    bestFor: 'Сочельник · Мастер-классы (DIY) и 101',
+    themeColor: '#B45309',
+    stops: [
+      {
+        timeOfDay: '08:30 · Завтрак дома',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Круассан из Costco + яйца + фильтр-кофе дома на Yixian Rd.',
+      },
+      {
+        timeOfDay: '10:30 · Утренний DIY',
+        placeId: 'songshan-cultural-park',
+        activityNote: 'Eslite Songyan Maker Village (выдувание стекла, тафтинг или керамика) либо музыкальная шкатулка Wooderful Life.',
+      },
+      {
+        timeOfDay: '12:30 · Обед вне дома',
+        placeId: 'zhuji-dumplings',
+        activityNote: 'Сяолунбао, хрустящие пирожки с говядиной и каши в Zhuji / Jhuji (Xinyi A13).',
+      },
+      {
+        timeOfDay: '14:30 · Бабл-ти',
+        placeId: 'chun-shui-tang-xinyi',
+        activityNote: 'Оригинальный бабл-ти 1987 года (или мастер-класс по боба) в Chun Shui Tang Xinyi A9.',
+      },
+      {
+        timeOfDay: '16:30 · Тайбэй 101',
+        placeId: 'taipei-101',
+        activityNote: 'Праздничный шопинг и мягкая молочная/матча нуга Sugar & Spice на этаже B1.',
+      },
+      {
+        timeOfDay: '18:45 · Ужин вне дома',
+        placeId: 'fujin-tree-101',
+        activityNote: 'Рождественский ужин в Fujin Tree Taiwanese Cuisine & Champagne 101 (или BaganHood Vegan Bistro).',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-04-dec-25',
+    title: 'Пт 25 дек (Рождество): Дадаочэн, массаж ножами и Q Square',
+    subtitle: 'Нуга и тост Zhen Fang дома, чайная фабрика Дихуа, Дао-Ляо, закат на Pier 5 и Haidilao.',
+    duration: '25 дек (День 4)',
+    bestFor: 'История, чай и необычные процедуры',
+    themeColor: '#9A3412',
+    stops: [
+      {
+        timeOfDay: '08:30 · Завтрак дома',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Мягкая нуга с молоком/матча + тост на углях из Zhen Fang, взятый домой.',
+      },
+      {
+        timeOfDay: '10:30 · Старая улица и чай',
+        placeId: 'dihua-street',
+        activityNote: 'Улица Дихуа и цех угольной обжарки чая Wang Tea (1890) с дегустацией.',
+      },
+      {
+        timeOfDay: '12:30 · Обед вне дома',
+        placeId: 'changs-halal-beef-noodle',
+        activityNote: 'Классический тайваньский суп с тушёной говядиной Chang’s (или Moon Moon Food).',
+      },
+      {
+        timeOfDay: '14:30 · Массаж ножами',
+        placeId: 'taipei-knife-massage',
+        activityNote: 'Древняя терапия Дао-Ляо в подземной улице Taipei City Mall у выхода Y16 (затупленные тесаки, без записи).',
+      },
+      {
+        timeOfDay: '16:30 · Закат у реки',
+        placeId: 'dadaocheng-wharf',
+        activityNote: 'Закатные DJ-сеты и фудкорты на набережной Dadaocheng Wharf Pier 5.',
+      },
+      {
+        timeOfDay: '19:00 · Ужин вне дома',
+        placeId: 'haidilao-q-square',
+        activityNote: 'Хого на 4 бульонах в Haidilao Q Square (или морепродукты в Hai Jiu Penghu).',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-05-dec-26',
+    title: 'Сб 26 дек: Capybara Knight и Christmasland в Баньцяо',
+    subtitle: 'Прямая синяя ветка до кафе с капибарами, обед, световое шоу Christmasland и теппаньяки.',
+    duration: '26 дек (День 5)',
+    bestFor: 'Капибары · Финальная неделя Christmasland',
+    themeColor: '#1D4ED8',
+    stops: [
+      {
+        timeOfDay: '08:30 · Завтрак дома',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Тёплое густое соевое молоко из Yes me + ананасовые пирожные с желтком ChiaTe Fenghuangsu.',
+      },
+      {
+        timeOfDay: '10:30 · Кафе с капибарами',
+        placeId: 'capybara-knight-cafe',
+        activityNote: 'Прямой поезд синей ветки от City Hall до Haishan (BL04) — кормление капибар и вафли Capybara-yaki.',
+      },
+      {
+        timeOfDay: '13:00 · Обед вне дома',
+        placeId: 'nextdoor-brunch-banqiao',
+        activityNote: 'Сытный бранч в NextDoor Banqiao (или якинику в Oh my! Yakiyan Banqiao).',
+      },
+      {
+        timeOfDay: '17:00 · Christmasland',
+        placeId: 'google-tpkd-office',
+        activityNote: 'Фестиваль New Taipei City Christmasland у станции Banqiao (до 28 дек!) — 3D-лазерное шоу и инсталляции Kanahei.',
+      },
+      {
+        timeOfDay: '19:30 · Ужин вне дома',
+        placeId: 'chamonix-banqiao',
+        activityNote: 'Теппаньяки в Chamonix Banqiao Minsheng (или французское бистро Lukas Tree).',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-06-dec-27',
+    title: 'Вс 27 дек: Шифэнь, водопады и фонарики Цзюфэня',
+    subtitle: 'Перекус нугой с собой, небесные фонарики, побережье, вечерний Цзюфэнь и ужин у Тётушки Су.',
+    duration: '27 дек (День 6)',
+    bestFor: 'Классическая поездка на весь день',
+    themeColor: '#7C2D12',
+    stops: [
+      {
+        timeOfDay: '08:00 · Завтрак дома',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Быстрый кофе, банан и нуга-крекеры (возьмите дополнительную пачку в дорогу!).',
+      },
+      {
+        timeOfDay: '10:00 · Небесные фонарики',
+        placeId: 'shifen-old-street',
+        activityNote: 'Запуск бумажного фонарика на рельсах и перекус уличной едой на обед.',
+      },
+      {
+        timeOfDay: '13:00 · Водопад',
+        placeId: 'shifen-waterfall',
+        activityNote: 'Лёгкая прогулка по мостикам к самому широкому водопаду Тайваня.',
+      },
+      {
+        timeOfDay: '15:00 · Фото-остановка',
+        placeId: 'golden-waterfall-yinyang-sea',
+        activityNote: 'Золотой водопад и двухцветное море Инь-Ян по дороге в Цзюфэнь.',
+      },
+      {
+        timeOfDay: '16:30 · Красные фонарики',
+        placeId: 'jiufen-old-street',
+        activityNote: 'Шарики из таро и горные чайные с видом на океан в сумерках.',
+      },
+      {
+        timeOfDay: '20:00 · Ужин вне дома',
+        placeId: 'aunt-sus-pizza',
+        activityNote: 'Возвращение в Тайбэй: хрустящая курочка и пицца Aunt Su’s (или Dubu House Songshan).',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-07-dec-28',
+    title: 'Пн 28 дек: Выпечка DIY в Шилине, Youmeca и рынок Жаохэ',
+    subtitle: 'Выпечка дома, мастер-класс в Kuo Yuan Ye, обед в Youmeca и ужин на ночном рынке Жаохэ.',
+    duration: '28 дек (День 7)',
+    bestFor: 'Выпечка DIY и хиты ночного рынка',
+    themeColor: '#0E7490',
+    stops: [
+      {
+        timeOfDay: '08:30 · Завтрак дома',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Выпечка из Rain Man Boulangerie и японский фильтр-кофе дома.',
+      },
+      {
+        timeOfDay: '10:30 · Утренний DIY',
+        placeId: 'bremen-tea-house',
+        activityNote: 'Музей выпечки Kuo Yuan Ye в Шилине (DIY ананасовые пирожные), затем Bremen Tea House или Greek - Go!.',
+      },
+      {
+        timeOfDay: '13:00 · Обед вне дома',
+        placeId: 'youmeca-restaurant',
+        activityNote: 'Японский бранч и кофе во флагманском ресторане YOUMECA Zhongxiao.',
+      },
+      {
+        timeOfDay: '16:00 · Прогулка и огни',
+        placeId: 'haidilao-qingcheng',
+        activityNote: 'Праздничная подсветка парка Xinzhongshan (или студия выпечки Home.焙小日子).',
+      },
+      {
+        timeOfDay: '18:30 · Ужин вне дома',
+        placeId: 'raohe-night-market',
+        activityNote: 'Мишленовские перцовые булочки, папайя с молоком и стритфуд на рынке Жаохэ. (Канатка Маокун по понедельникам закрыта.)',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-08-dec-29',
+    title: 'Вт 29 дек: Стеклянная канатка Маокун и чайные террасы',
+    subtitle: 'Завтрак в стиле Fuhang дома, обед в Даане, зоопарк, канатка Crystal Cabin и ужин в горах.',
+    duration: '29 дек (День 8)',
+    bestFor: 'Чайные церемонии и горные панорамы',
+    themeColor: '#15803D',
+    stops: [
+      {
+        timeOfDay: '08:30 · Завтрак дома',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Рисовый ролл фаньтуань / лепёшка шаобин в стиле Fuhang и тёплое соевое молоко дома.',
+      },
+      {
+        timeOfDay: '12:00 · Обед вне дома',
+        placeId: 'toasteria-cafe',
+        activityNote: 'Средиземноморский обед в TOASTERiA CAFE (или теппаньяки Nanshan).',
+      },
+      {
+        timeOfDay: '14:00 · Панды',
+        placeId: 'taipei-zoo',
+        activityNote: 'По желанию — павильон гигантских панд перед подъёмом на канатке.',
+      },
+      {
+        timeOfDay: '16:15 · Чай и закат',
+        placeId: 'maokong-camphor-trail-teahouses',
+        activityNote: 'Кабинка Crystal Cabin со стеклянным полом до Маокуна: чай Тегуаньинь с видом на Тайбэй 101.',
+      },
+      {
+        timeOfDay: '18:45 · Ужин вне дома',
+        placeId: 'haidilao-breeze-nanshan',
+        activityNote: 'Лапша на чайном масле в горах Маокун или возвращение в Синьи в Haidilao Breeze NanShan.',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-09-dec-30',
+    title: 'Ср 30 дек: Симыньдин, мытьё головы и огни Гунгуаня',
+    subtitle: 'Завтрак Yes me дома, пенный шампунь сидя, обед в Симыньдине, фестиваль света и тако Pàng.',
+    duration: '30 дек (День 9)',
+    bestFor: 'Неоновые кварталы и фестиваль света',
+    themeColor: '#6D28D9',
+    stops: [
+      {
+        timeOfDay: '08:30 · Завтрак дома',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Редечные пироги и хрустящий даньбин из Yes me с горячим чаем дома.',
+      },
+      {
+        timeOfDay: '10:30 · Симыньдин',
+        placeId: 'ximending',
+        activityNote: 'Прогулка по кварталу и тайваньское мытьё головы сидя (台式坐洗) со скульптурой из пены.',
+      },
+      {
+        timeOfDay: '12:30 · Обед вне дома',
+        placeId: 'calcutta-indian-food',
+        activityNote: 'Баттер чикен, палак панир и чесночный наан в Calcutta Indian Food (или Haidilao Ximen).',
+      },
+      {
+        timeOfDay: '16:30 · Фестиваль света',
+        placeId: 'gongguan',
+        activityNote: 'Район NTU и фестиваль огней Taipei Water Park (до 31 декабря).',
+      },
+      {
+        timeOfDay: '19:00 · Ужин вне дома',
+        placeId: 'pang-taqueria',
+        activityNote: 'Крафтовые тако в Pàng Taqueria (или Second Floor Cafe NTNU). По пути можно заглянуть на площадь у Taipei Dome (концерт Jolin Tsai).',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-10-dec-31',
+    title: 'Чт 31 дек (Новый год): Салют Тайбэй 101 и концерт у Мэрии',
+    subtitle: 'Без такси! Спокойный день в Синьи, обед в Din Tai Fung 101, раннее хого и фейерверк в полночь.',
+    duration: '31 дек (День 10)',
+    bestFor: 'Новогодняя ночь · Пешком домой!',
+    themeColor: '#DC2626',
+    stops: [
+      {
+        timeOfDay: '09:00 · Завтрак дома',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Японский рулет YOUMECA + кофе + ананасовые пирожные ChiaTe дома.',
+      },
+      {
+        timeOfDay: '10:45 · Спокойное утро',
+        placeId: 'hermits-hut',
+        activityNote: 'Утреннее чаепитие Гунфу-Ча в Hermit’s Hut (6 мин от дома) или кофе в Brownies.',
+      },
+      {
+        timeOfDay: '12:00 · Обед вне дома',
+        placeId: 'din-tai-fung-101',
+        activityNote: 'Ранний обед с сяолунбао в Din Tai Fung Taipei 101 до вечерних толп.',
+      },
+      {
+        timeOfDay: '14:30 · Саундчеки',
+        placeId: 'xinyi-district',
+        activityNote: 'Открытые дневные репетиции концерта на площади у Мэрии Тайбэя (13:00–17:00).',
+      },
+      {
+        timeOfDay: '17:30 · Ранний новогодний ужин',
+        placeId: 'zhujian-hotpot',
+        activityNote: 'Ужин в Jhujian / Zhujian Stone Hot Pot (или Twozzim) до перекрытия улиц.',
+      },
+      {
+        timeOfDay: '22:30 · Отсчёт и салют',
+        placeId: 'sun-yat-sen-memorial',
+        activityNote: 'Лучший обзор с наветренной стороны у Мемориала Сунь Ятсена — 6-минутный салют над 101, затем 10 мин пешком домой!',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-11-jan-01',
+    title: 'Пт 1 янв (Новый год): Поздний бранч и ловля креветок',
+    subtitle: 'Завтрак дома, ретро-кофейня Museum 50, бургеры TRIPLE T, крытая ловля креветок и изакая.',
+    duration: '1 янв (День 11)',
+    bestFor: 'Восстановление и местный колорит',
+    themeColor: '#047857',
+    stops: [
+      {
+        timeOfDay: '10:00 · Завтрак дома',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Ленивый праздничный завтрак: круассаны Costco, яйца, фрукты, кофе и оставшаяся нуга.',
+      },
+      {
+        timeOfDay: '12:30 · Обед вне дома',
+        placeId: 'triple-t-burger',
+        activityNote: 'Сочные бургеры и десерт в TRIPLE T Xinyi (или корейский Seoraksan).',
+      },
+      {
+        timeOfDay: '14:30 · Ретро-кофе',
+        placeId: 'museum-50-coffee',
+        activityNote: 'Сифонный кофе среди винтажных игрушек и плакатов 1950–60-х годов.',
+      },
+      {
+        timeOfDay: '16:30 · Ловля креветок',
+        placeId: 'xin-chao-shrimp-fishing',
+        activityNote: 'Крытый клуб Quan Jia Le: поймайте гигантских креветок и запеките их в соли прямо в зале!',
+      },
+      {
+        timeOfDay: '19:30 · Ужин вне дома',
+        placeId: 'li-jun-izakaya',
+        activityNote: 'Якитори в Li Jun Izakaya (или японский ресторан Yamato в Чжуншане).',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-12-jan-02',
+    title: 'Сб 2 янв: Тайчжун — парк аттракционов Lihpao Land',
+    subtitle: 'Ранний кофе и нуга в дорогу, скоростной поезд HSR, Lihpao Land и ужин по возвращении.',
+    duration: '2 янв (День 12)',
+    bestFor: 'Аттракционы и скоростной поезд HSR',
+    themeColor: '#BE185D',
+    stops: [
+      {
+        timeOfDay: '07:30 · Завтрак дома',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Ранний кофе дома + крекеры с нугой ChiaTe и Saint Peter в поезд HSR.',
+      },
+      {
+        timeOfDay: '10:00 · Парк и обед',
+        placeId: 'lihpao-land-taichung',
+        activityNote: 'Курорт Lihpao Land (колесо обозрения Sky Dream, аттракционы) и обед в аутлете Lihpao.',
+      },
+      {
+        timeOfDay: '19:30 · Ужин вне дома',
+        placeId: 'dubu-house-breeze-station',
+        activityNote: 'По возвращении на вокзал — корейский суп в Dubu House Breeze (или изакая Hachiyo).',
+      },
+      {
+        timeOfDay: '21:15 · Восстановление после парка',
+        placeId: 'six-star-foot-massage',
+        activityNote: 'По желанию — 60-минутный массаж стоп у Мэрии (9 мин пешком домой) после целого дня в Lihpao Land.',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-13-jan-03',
+    title: 'Вс 3 янв: Янминшань, Бэйтоу и закат в Даньшуе',
+    subtitle: 'Завтрак Yes me дома, вулканические тропы, термальные источники, закат на набережной и Shabu Ong.',
+    duration: '3 янв (День 13)',
+    bestFor: 'Природа, источники и морской закат',
+    themeColor: '#0369A1',
+    stops: [
+      {
+        timeOfDay: '08:00 · Завтрак дома',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Хрустящий даньбин и густое соевое молоко 1:8 из Yes me перед поездкой на север.',
+      },
+      {
+        timeOfDay: '09:30 · Вулканы',
+        placeId: 'yangmingshan-np',
+        activityNote: 'Дымящиеся фумаролы Сяоюкэн и луга Цинтяньган.',
+      },
+      {
+        timeOfDay: '12:30 · Обед и источники',
+        placeId: 'beitou-thermal-valley',
+        activityNote: 'Изумрудная Долина Термальных источников в Бэйтоу и обед (или японское карри TienFood).',
+      },
+      {
+        timeOfDay: '16:00 · Закат',
+        placeId: 'tamsui',
+        activityNote: 'Старая улица Даньшуя и причал Рыбаков на закате над проливом.',
+      },
+      {
+        timeOfDay: '19:00 · Ужин вне дома',
+        placeId: 'shabu-ong',
+        activityNote: 'Хого в Shabu Ong (Даань) или Chan Chi (Синьчжуан) — последний вечер огней Синьи!',
+      },
+    ],
+  },
+  {
+    id: 'trip-day-14-jan-04',
+    title: 'Пн 4 янв: Чай, закупка сувениров и прощальный ужин',
+    subtitle: 'Любимые снеки дома, котокафе, обед в Kai Men Cha Dang, забег в ChiaTe и ужин Kanpai Classic.',
+    duration: '4 янв (День 14)',
+    bestFor: 'Спокойный финал и подарки домой',
+    themeColor: '#4338CA',
+    stops: [
+      {
+        timeOfDay: '08:30 · Завтрак дома',
+        placeId: 'my-stay-xinyi-brownies',
+        activityNote: 'Финальный завтрак из хитов: тёплые кофейные нуга-крекеры Saint Peter, ChiaTe и кофе/чай.',
+      },
+      {
+        timeOfDay: '10:30 · Спокойное утро',
+        placeId: 'meow-house-cat-cafe',
+        activityNote: 'Котокафе Meow House и десерты Meet Fresh в соседнем Syntrend.',
+      },
+      {
+        timeOfDay: '12:30 · Обед вне дома',
+        placeId: 'kai-men-cha-dang',
+        activityNote: 'Улун и лёгкие закуски в Kai Men Cha Dang (или индийская кухня Madras Magic).',
+      },
+      {
+        timeOfDay: '14:30 · Сувениры',
+        placeId: 'chiate-bakery-pineapple',
+        activityNote: 'Подарочные коробки в ChiaTe Bakery (Суншань) и крупные снеки в Costco Neihu.',
+      },
+      {
+        timeOfDay: '18:30 · Прощальный ужин',
+        placeId: 'kanpai-classic-xinyi',
+        activityNote: 'Праздничный ужин в Kanpai Classic Xinyi (или буфет Eatogether Xinyi).',
+      },
+    ],
+  },
+  {
     id: 'day-1-xinyi-icons',
     title: 'День 1: Район Синьи, башня Тайбэй 101 и закат на Горе Слона',
     subtitle: 'Креативные парки, легендарные пельмени сяолунбао и лучший закат с видом на небоскребы.',

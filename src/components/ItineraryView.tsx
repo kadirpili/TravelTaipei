@@ -63,8 +63,8 @@ export const ItineraryView: React.FC<ItineraryViewProps> = ({
             </p>
             <h2 className="text-lg sm:text-xl font-bold text-slate-900 mt-0.5">
               {lang === 'ru'
-                ? 'Идеи маршрутов на 1–4 дня'
-                : 'Suggested 1-Day & Multi-Day Itineraries'}
+                ? 'План на 2 недели (22 дек – 4 янв) и готовые маршруты'
+                : 'Your 14-Day Plan (Dec 22 – Jan 4) & Curated Routes'}
             </h2>
           </div>
           <span className="text-xs text-slate-500">
@@ -101,7 +101,7 @@ export const ItineraryView: React.FC<ItineraryViewProps> = ({
                       isSelected ? 'text-amber-300' : 'text-amber-800'
                     }`}
                   >
-                    0{index + 1}. {itinerary.duration}
+                    {String(index + 1).padStart(2, '0')}. {itinerary.duration}
                   </span>
                   <span
                     className={`text-[11px] ${
@@ -149,7 +149,7 @@ export const ItineraryView: React.FC<ItineraryViewProps> = ({
 
             return (
               <div
-                key={stop.placeId}
+                key={`${stop.placeId}-${idx}`}
                 className="py-4 first:pt-0 last:pb-0 flex flex-col sm:flex-row sm:items-start justify-between gap-4"
               >
                 <img
@@ -163,7 +163,9 @@ export const ItineraryView: React.FC<ItineraryViewProps> = ({
                 <div className="space-y-1 flex-1 min-w-0">
                   <div className="flex flex-wrap items-center gap-1.5 text-xs text-slate-500">
                     <span className="font-mono-num font-bold text-amber-800">
-                      {lang === 'ru' ? `Точка 0${idx + 1}` : `Stop 0${idx + 1}`}
+                      {lang === 'ru'
+                        ? `Точка ${String(idx + 1).padStart(2, '0')}`
+                        : `Stop ${String(idx + 1).padStart(2, '0')}`}
                     </span>
                     <span aria-hidden="true">·</span>
                     <span className="font-medium text-slate-700">
