@@ -1,13 +1,9 @@
 {
   "version": "1.0.0",
-  "syncedAt": "2026-12-21T03:46:01.249Z",
-  "placesCount": 117,
-  "savedIds": [
-    "taipei-101",
-    "din-tai-fung-101",
-    "jiufen-old-street"
-  ],
-  "savedPlacesCount": 3,
+  "syncedAt": "2026-12-21T04:26:39.846Z",
+  "placesCount": 120,
+  "savedIds": [],
+  "savedPlacesCount": 0,
   "remoteMountainSpotsCount": 25,
   "places": [
     {
@@ -2610,6 +2606,87 @@
         "Thick Soy Milk",
         "Lane 42 Next to Stay",
         "Local Morning Spot"
+      ]
+    },
+    {
+      "id": "huashan-1914-creative-park",
+      "name": "Huashan 1914 Cultural & Creative Park",
+      "chineseName": "華山1914文化創意產業園區",
+      "macroCategory": "sights",
+      "subCategory": "Cultural & Universities",
+      "district": "Zhongzheng",
+      "city": "Taipei",
+      "lat": 25.0441,
+      "lng": 121.5293,
+      "overview": "Historic 1914 Japanese-era sake and camphor refinery transformed into Taipei’s premier creative park with indie exhibitions, design boutiques, Wooderful Life, restaurants, and open green lawns. Great on Mondays when most museums are closed.",
+      "googleMapsUrl": "https://maps.google.com/?q=Huashan+1914+Creative+Park+Taipei",
+      "mrtStation": "Zhongxiao Xinsheng Station (Exit 1 — 4 min walk)",
+      "priceTier": "Free",
+      "recommendedDuration": "1.5–3 hours",
+      "insiderTip": "Outdoor grounds are open 24 hours; most shops, cafés, and pop-up exhibitions run daily 11:00–21:00 (including Mondays!). Combine with nearby Syntrend Creative Park or Fuhang Soy Milk.",
+      "featured": true,
+      "tags": [
+        "Huashan 1914",
+        "Cultural Park",
+        "Creative Park",
+        "Pop-Up Exhibitions",
+        "Open Monday",
+        "Indie Shops",
+        "Family Friendly"
+      ]
+    },
+    {
+      "id": "lopia-taipei-dome",
+      "name": "LOPIA Japanese Grocery Store (Taipei Dome Garden City)",
+      "chineseName": "LOPIA 遠東Garden City 大巨蛋店",
+      "macroCategory": "dining",
+      "subCategory": "Japanese & Teppanyaki",
+      "district": "Xinyi",
+      "city": "Taipei",
+      "lat": 25.0419,
+      "lng": 121.5597,
+      "overview": "Cult Japanese supermarket chain located right in the B2 level of Taipei Dome Far Eastern Garden City — just a 5-minute walk from your Xinyi stay! Famous for Wagyu beef, fresh sushi platters, Japanese strawberries, bento boxes, pizza, and a specialty sake/alcohol zone.",
+      "googleMapsUrl": "https://maps.google.com/?q=LOPIA+Far+Eastern+Garden+City+Taipei+Dome",
+      "mrtStation": "Sun Yat-Sen Memorial Hall Station (Exit 5 — direct connection)",
+      "priceTier": "$",
+      "recommendedDuration": "45–75 mins",
+      "insiderTip": "Right next to your stay on Yixian Rd! Perfect for grabbing fresh sushi, fruit, Japanese snacks, and breakfast supplies for home. Note: LOPIA also has a second Taipei branch at LaLaport Nangang B1.",
+      "featured": true,
+      "tags": [
+        "LOPIA",
+        "Japanese Grocery",
+        "Supermarket",
+        "Taipei Dome",
+        "Garden City",
+        "Near Stay",
+        "Sushi & Snacks"
+      ]
+    },
+    {
+      "id": "yannick-cakes-xinyi",
+      "name": "Ya Ni Ke / Yannick Cakes (Xinyi Dream Plaza & Yongkang)",
+      "chineseName": "亞尼克 Yannick 生乳捲",
+      "macroCategory": "tea_cafe",
+      "subCategory": "Tea Houses & Desserts",
+      "district": "Xinyi",
+      "city": "Taipei",
+      "lat": 25.0402,
+      "lng": 121.5656,
+      "overview": "Taiwan’s beloved cake & pastry house famous for cloud-soft Hokkaido fresh-cream Swiss rolls (生乳捲), seasonal fruit tarts, and baked cheese pastries. Convenient Xinyi counter inside Uni Dream Plaza B2 (松高路11號B2), plus a full shop near Yongkang Street / Dongmen MRT.",
+      "googleMapsUrl": "https://maps.google.com/?q=Yannick+Dream+Plaza+Xinyi+Taipei",
+      "mrtStation": "Taipei City Hall Station (Exit 2 — direct to Dream Plaza B2)",
+      "priceTier": "$",
+      "recommendedDuration": "15–30 mins",
+      "insiderTip": "Grab an original or seasonal fresh-cream Swiss roll (生乳捲) to keep in your fridge for breakfast at home! 24-hour YTM cake vending machines are also inside Taipei 101, Dongmen, and Songshan MRT stations.",
+      "featured": true,
+      "tags": [
+        "Ya Ni Ke",
+        "Yannick",
+        "Cakes",
+        "Swiss Roll",
+        "生乳捲",
+        "Xinyi",
+        "Breakfast Snack"
       ]
     }
   ]
