@@ -748,50 +748,31 @@ export default function App() {
               className="absolute inset-0 bg-gradient-to-r from-slate-950/88 via-slate-950/60 to-slate-950/20"
               aria-hidden="true"
             />
-            <div className="relative z-10 w-full p-4 sm:p-6 flex flex-col md:flex-row md:items-end justify-between gap-3">
-              <div className="space-y-1 max-w-xl">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-amber-300/95">
+            <div className="relative z-10 w-full p-5 sm:p-7 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+              <div className="space-y-1">
+                <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-amber-300/95">
                   {lang === 'ru'
-                    ? '22 дек 2026 — 5 янв 2027 · Синьи, Yixian Rd'
-                    : '22 Dec 2026 — 5 Jan 2027 · Xinyi, Yixian Rd'}
+                    ? '22 дек – 5 янв · Синьи'
+                    : '22 Dec – 5 Jan · Xinyi'}
                 </p>
-                <h1 className="font-display text-2xl sm:text-3xl font-bold text-white leading-tight">
-                  {lang === 'ru' ? 'Ваш спокойный гид по Тайбэю' : 'Taipei, calmly organized'}
+                <h1 className="font-display text-2xl sm:text-4xl font-bold text-white leading-tight">
+                  {lang === 'ru' ? 'Тайбэй' : 'Taipei'}
                 </h1>
-                <p className="text-xs sm:text-sm text-stone-200/90 leading-relaxed">
-                  {lang === 'ru'
-                    ? 'План на 2 недели от дома, подтверждённые рейсы Air China, карта и лучшие места без очередей.'
-                    : '14-day plan from home, Air China flights, interactive map, and weekday-smart local picks.'}
-                </p>
               </div>
-              <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+              <div className="flex items-center gap-2">
                 <button
                   type="button"
                   onClick={() => handleTabChange('itineraries')}
-                  className="px-3.5 py-2 rounded-full bg-white text-slate-900 text-xs font-semibold hover:bg-stone-100 transition-colors shadow-xs whitespace-nowrap"
+                  className="px-4 py-2 rounded-full bg-white text-slate-900 text-xs font-semibold hover:bg-stone-100 transition-colors shadow-sm whitespace-nowrap"
                 >
                   {lang === 'ru' ? 'План на 14 дней' : '14-Day Plan'}
                 </button>
                 <button
                   type="button"
                   onClick={() => handleTabChange('flights')}
-                  className="px-3.5 py-2 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-white text-xs font-semibold hover:bg-white/25 transition-colors whitespace-nowrap"
+                  className="px-4 py-2 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-white text-xs font-semibold hover:bg-white/25 transition-colors whitespace-nowrap"
                 >
-                  {lang === 'ru' ? 'Рейсы · NKGH0S' : 'Flights · NKGH0S'}
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleTabChange('events')}
-                  className="px-3.5 py-2 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-white text-xs font-semibold hover:bg-white/25 transition-colors whitespace-nowrap"
-                >
-                  {lang === 'ru' ? 'События' : 'Events'}
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleTabChange('activities')}
-                  className="px-3.5 py-2 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-white text-xs font-semibold hover:bg-white/25 transition-colors whitespace-nowrap"
-                >
-                  {lang === 'ru' ? 'Активности' : 'Activities'}
+                  {lang === 'ru' ? 'Рейсы' : 'Flights'}
                 </button>
               </div>
             </div>
