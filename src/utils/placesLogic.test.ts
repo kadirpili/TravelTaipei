@@ -481,7 +481,7 @@ test('FESTIVE_EVENTS (Dec 22 – Jan 7) have valid placeIds, date phases, catego
 });
 
 test('TAIWAN_ACTIVITIES cover foot massage, knife massage, tea ceremonies, shrimp fishing, and map to valid placeIds', () => {
-  assert.equal(TAIWAN_ACTIVITIES.length, 12);
+  assert.equal(TAIWAN_ACTIVITIES.length, 11);
   const validPlaceIds = new Set(PLACES_DATA.map((p) => p.id));
 
   for (const act of TAIWAN_ACTIVITIES) {

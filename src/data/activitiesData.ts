@@ -42,8 +42,8 @@ export const ACTIVITY_CATEGORIES: Array<{
 }> = [
   {
     id: 'all',
-    labelEn: 'All Taiwanese Activities (12)',
-    labelRu: 'Все активности Тайваня (12)',
+    labelEn: 'All Taiwanese Activities (11)',
+    labelRu: 'Все активности Тайваня (11)',
     emoji: '💆',
   },
   {
@@ -152,46 +152,6 @@ export const TAIWAN_ACTIVITIES: TaiwanActivityItem[] = [
     placeIds: ['taipei-knife-massage', 'haidilao-q-square', 'dihua-street'],
     googleMapsUrl: 'https://maps.google.com/?q=Taipei+City+Mall+Exit+Y16+Knife+Massage',
     bookingOrOfficialUrl: 'https://www.daoliao.com/',
-  },
-  {
-    id: 'taiwanese-seated-shampoo-massage',
-    category: 'massage_wellness',
-    isSignature: true,
-    titleEn: 'Taiwanese Salon Seated Bubble Shampoo & Acupressure Scalp Massage (台式坐洗)',
-    titleRu: 'Тайваньское мытьё головы сидя в кресле с пенной скульптурой и массажем скальпа (台式坐洗)',
-    titleZh: '正宗台式坐洗 & 泡沫造型頭皮SPA按摩',
-    subtitleEn: 'Sit upright as a stylist sculpts gravity-defying shampoo foam towers on your head + 30-min scalp massage',
-    subtitleRu: 'Знаменитый ритуал салонов Тайбэя: 30 минут точечного массажа головы и невероятные башни из густой пены для фото!',
-    durationEn: '45 – 60 mins',
-    durationRu: '45 – 60 минут',
-    bestTimeEn: 'Daily 11:00 – 20:30',
-    bestTimeRu: 'Ежедневно 11:00 – 20:30',
-    priceRangeEn: 'NT$450–900 (~$14–$28) incl. blow-dry styling',
-    priceRangeRu: 'NT$450–900 (~$14–$28) включая укладку феном',
-    venueEn: 'Pro Cutti / H Gallery / Ximending & Zhongshan Traditional Hair Salons',
-    venueRu: 'Традиционные и спа-салоны в районах Симыньдин, Чжуншань и у Тайбэй 101',
-    venueZh: '西門町 / 中山區 / 永康街 台式坐洗髮廊',
-    descriptionEn:
-      'Unlike anywhere else in the world, a traditional Taiwanese shampoo (台式坐洗) happens while you sit completely upright in the styling chair! The stylist pours cool shampoo directly onto your dry hair and uses small splashes of water to whip up a dense, drip-free lather—massaging your scalp, temples, neck, and ears for 25 minutes before sculpting your foam-covered hair into hilarious gravity-defying shapes (a towering 30cm unicorn horn, Mickey Mouse ears, a heart, or Taipei 101!) so you can take photos before rinsing and blow-drying.',
-    descriptionRu:
-      'Уникальная тайваньская традиция, которую обожают путешественники: в местных салонах голову моют прямо сидя в обычном парикмахерском кресле! Мастер наносит шампунь прямо на сухие волосы и взбивает его в настолько густую, плотную пену, что ни одна капля не течёт по лицу. В течение 25 минут вам делают глубокий акупунктурный массаж кожи головы, висков, шеи и ушных раковин, а затем прямо на вашей голове лепят из пены невероятные стоячие скульптуры (30-сантиметровый рог единорога, сердечко, ушки Микки-Мауса или шпиль Тайбэй 101!) для весёлых селфи, после чего смывают воду и делают красивую укладку феном.',
-    stepByStepEn: [
-      'Sit upright in the salon chair—the dense Taiwanese shampoo foam technique never drips down your face!',
-      'Photo Moment: Ask the stylist for "Pàopào zàoxíng (泡泡造型)" to get a towering foam cone, heart, or bow sculpted on your head',
-      'Finishes with a warm waterfall rinse, hot towel ear/neck press, and professional blow-dry styling',
-    ],
-    stepByStepRu: [
-      'Всё происходит сидя перед зеркалом — особая техника взбивания густой пены гарантирует, что вода не течёт на лицо и одежду',
-      'Момент для фото: покажите мастеру фразу «泡泡造型 (Pàopào zàoxíng)», чтобы вам слепили высокую пенную корону, рог или сердечко!',
-      'Завершается тёплым ополаскиванием, горячим компрессом для ушей и шеи и профессиональной укладкой феном',
-    ],
-    proTipEn:
-      'Show the stylist the Chinese phrase "請幫我做台式坐洗＋泡泡造型拍照" ("Please give me a seated shampoo + foam sculpture for photos")!',
-    proTipRu:
-      'Просто покажите в салоне фразу на экране: «請幫我做台式坐洗＋泡泡造型拍照» («Пожалуйста, сделайте тайваньское мытьё сидя + пенную фигуру для фото»)!',
-    placeIds: ['ximending', 'yongkang-street', 'taipei-101'],
-    googleMapsUrl: 'https://maps.google.com/?q=Ximending+Hair+Salon+Shampoo+Taipei',
-    bookingOrOfficialUrl: 'https://www.klook.com/en-US/city/19-taipei-things-to-do/',
   },
   {
     id: 'traditional-gongfu-tea-drinking',

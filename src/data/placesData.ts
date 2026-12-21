@@ -1610,23 +1610,6 @@ export const PLACES_DATA: PlaceItem[] = [
   // 10. MEDITERRANEAN, MIDDLE EASTERN & HALAL STREET
   // ==========================================
   {
-    id: 'miznon-taipei',
-    name: 'Miznon Taipei',
-    chineseName: '米諾台北 Miznon',
-    macroCategory: 'dining',
-    subCategory: 'Mediterranean & Middle Eastern',
-    district: "Da'an",
-    city: 'Taipei',
-    lat: 25.0426,
-    lng: 121.5498,
-    overview: 'Vibrant Tel Aviv-born Mediterranean bistro famous for cloud-soft stuffed pita pockets, whole roasted baby cauliflower, and energetic open-kitchen vibes.',
-    googleMapsUrl: 'https://maps.google.com/?q=Miznon+Taipei',
-    mrtStation: 'Zhongxiao Dunhua Station',
-    priceTier: '$$',
-    featured: true,
-    tags: ['Stuffed Pitas', 'Roasted Cauliflower', 'Mediterranean'],
-  },
-  {
     id: 'hala-chicken',
     name: 'Hala Chicken Da’an Flagship',
     chineseName: 'Hala Chicken 大安創始店',
@@ -2453,7 +2436,7 @@ export const CURATED_ITINERARIES: CuratedItinerary[] = [
   {
     id: 'trip-day-02-dec-23',
     title: 'Wed Dec 23: Yongkang St & Da’an Foodie Loop',
-    subtitle: 'Warmed nougat crackers at home, Din Tai Fung lunch, Daan Forest Park, guava coffee & Miznon/Kanpai.',
+    subtitle: 'Warmed nougat crackers at home, Din Tai Fung lunch, Daan Forest Park, guava coffee & Kanpai.',
     duration: 'Dec 23 (Day 2)',
     bestFor: 'Foodies, Tea & Coffee Hoppers',
     themeColor: '#0F766E',
@@ -2480,8 +2463,8 @@ export const CURATED_ITINERARIES: CuratedItinerary[] = [
       },
       {
         timeOfDay: '06:30 PM · Dinner Outside',
-        placeId: 'miznon-taipei',
-        activityNote: 'Israeli pita street food at Miznon Taipei (or book the 8 PM toast at Kanpai Yakiniku Main Shop).',
+        placeId: 'kanpai-main',
+        activityNote: 'Book the 8 PM toast at Kanpai Yakiniku Main Shop in Da’an.',
       },
     ],
   },
@@ -2726,7 +2709,7 @@ export const CURATED_ITINERARIES: CuratedItinerary[] = [
       {
         timeOfDay: '10:30 AM · Ximending Fun',
         placeId: 'ximending',
-        activityNote: 'Explore Ximending pedestrian alleys & try a Taiwanese Seated Bubble Shampoo (台式坐洗) with foam sculpture.',
+        activityNote: 'Explore Ximending pedestrian alleys, Red House market, and local street snacks.',
       },
       {
         timeOfDay: '12:30 PM · Lunch Outside',

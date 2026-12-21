@@ -1064,13 +1064,6 @@ export const PLACE_TRANSLATIONS_RU: Record<string, PlaceTranslationRu> = {
   },
 
   // 10. MEDITERRANEAN & MIDDLE EASTERN
-  'miznon-taipei': {
-    nameRu: 'Средиземноморское бистро Miznon Taipei (米諾台北)',
-    overviewRu:
-      'Яркое тель-авивское бистро в районе Даань, знаменитое воздушными питами с сочными начинками, запеченной целиком цветной капустой и открытой кухней.',
-    mrtStationRu: 'Метро Zhongxiao Dunhua',
-    tagsRu: ['Питы с начинками', 'Запеченная цветная капуста', 'Средиземноморье'],
-  },
   'hala-chicken': {
     nameRu: 'Hala Chicken — Курица с рисом по-нью-йоркски (大安創始店)',
     overviewRu:
@@ -1503,7 +1496,7 @@ export const ITINERARIES_RU: CuratedItinerary[] = [
   {
     id: 'trip-day-02-dec-23',
     title: 'Ср 23 дек: Улица Юнкан и гастро-район Даань',
-    subtitle: 'Тёплые нуга-крекеры дома, обед в Din Tai Fung, парк Даань, кофе с гуавой и ужин в Miznon/Kanpai.',
+    subtitle: 'Тёплые нуга-крекеры дома, обед в Din Tai Fung, парк Даань, кофе с гуавой и ужин в Kanpai.',
     duration: '23 дек (День 2)',
     bestFor: 'Гурманы, чай и кофейни',
     themeColor: '#0F766E',
@@ -1530,8 +1523,8 @@ export const ITINERARIES_RU: CuratedItinerary[] = [
       },
       {
         timeOfDay: '18:30 · Ужин вне дома',
-        placeId: 'miznon-taipei',
-        activityNote: 'Уличная средиземноморская кухня в пите в Miznon Taipei (или якинику в Kanpai Main Shop).',
+        placeId: 'kanpai-main',
+        activityNote: 'Якинику на углях и общий тост в 20:00 в Kanpai Main Shop.',
       },
     ],
   },
@@ -1762,7 +1755,7 @@ export const ITINERARIES_RU: CuratedItinerary[] = [
   },
   {
     id: 'trip-day-09-dec-30',
-    title: 'Ср 30 дек: Симыньдин, мытьё головы и огни Гунгуаня',
+    title: 'Ср 30 дек: Симыньдин и огни Гунгуаня',
     subtitle: 'Завтрак Yes me дома, пенный шампунь сидя, обед в Симыньдине, фестиваль света и тако Pàng.',
     duration: '30 дек (День 9)',
     bestFor: 'Неоновые кварталы и фестиваль света',
@@ -1776,7 +1769,7 @@ export const ITINERARIES_RU: CuratedItinerary[] = [
       {
         timeOfDay: '10:30 · Симыньдин',
         placeId: 'ximending',
-        activityNote: 'Прогулка по кварталу и тайваньское мытьё головы сидя (台式坐洗) со скульптурой из пены.',
+        activityNote: 'Прогулка по кварталу Симыньдин, маркет у Красного дома и уличная еда.',
       },
       {
         timeOfDay: '12:30 · Обед вне дома',

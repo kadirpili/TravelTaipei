@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "syncedAt": "2026-12-21T03:33:40.623Z",
-  "placesCount": 124,
+  "syncedAt": "2026-12-21T03:36:35.886Z",
+  "placesCount": 123,
   "savedIds": [
     "taipei-101",
     "din-tai-fung-101",
@@ -1788,27 +1788,6 @@
         "Beef Pho",
         "Spring Rolls",
         "Banqiao"
-      ]
-    },
-    {
-      "id": "miznon-taipei",
-      "name": "Miznon Taipei",
-      "chineseName": "米諾台北 Miznon",
-      "macroCategory": "dining",
-      "subCategory": "Mediterranean & Middle Eastern",
-      "district": "Da'an",
-      "city": "Taipei",
-      "lat": 25.0426,
-      "lng": 121.5498,
-      "overview": "Vibrant Tel Aviv-born Mediterranean bistro famous for cloud-soft stuffed pita pockets, whole roasted baby cauliflower, and energetic open-kitchen vibes.",
-      "googleMapsUrl": "https://maps.google.com/?q=Miznon+Taipei",
-      "mrtStation": "Zhongxiao Dunhua Station",
-      "priceTier": "$$",
-      "featured": true,
-      "tags": [
-        "Stuffed Pitas",
-        "Roasted Cauliflower",
-        "Mediterranean"
       ]
     },
     {
