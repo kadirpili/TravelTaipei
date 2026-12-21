@@ -867,13 +867,6 @@ export const PLACE_TRANSLATIONS_RU: Record<string, PlaceTranslationRu> = {
     mrtStationRu: 'Метро Xinpu / Banqiao',
     tagsRu: ['Мясные сеты на гриле', 'Баньцяо', 'Для компании'],
   },
-  'li-jun-izakaya': {
-    nameRu: 'Изакая Li Jun и квартал изакай Чжуншань (狸君居酒屋)',
-    overviewRu:
-      'Высоко оцененная японская изакая в переулках Чжуншаня (рядом также отличные изакаи Chu Cang Jiu, Mura на Linsen и GUGU Yakitori).',
-    mrtStationRu: 'Метро Zhongshan',
-    tagsRu: ['Переулки Чжуншань', 'Якитори', 'Вечерняя атмосфера'],
-  },
   'ootoya-unipresident': {
     nameRu: 'Японский ресторан OOTOYA (Taipei City Hall / Uni-Ustyle B2)',
     overviewRu:
@@ -1034,13 +1027,6 @@ export const PLACE_TRANSLATIONS_RU: Record<string, PlaceTranslationRu> = {
     mrtStationRu: 'Метро Nanjing Fuxing',
     tagsRu: ['Южная и Северная Индия', 'Доса и Наан', 'Суншань'],
   },
-  'calcutta-indian-food': {
-    nameRu: 'Индийское кафе Calcutta Indian Food (加爾各答印度料理)',
-    overviewRu:
-      'Уютный индийский ресторан прямо в Симыньдине: курица баттер-чикен, палак панир со шпинатом, бирьяни и свежие лепешки наан.',
-    mrtStationRu: 'Метро Ximen',
-    tagsRu: ['Индийская кухня', 'Симыньдин', 'Свежий наан'],
-  },
   'ms-indian-restaurant': {
     nameRu: 'Индийский ресторан Ms Indian Restaurant (米斯印度餐廳)',
     overviewRu:
@@ -1121,15 +1107,6 @@ export const PLACE_TRANSLATIONS_RU: Record<string, PlaceTranslationRu> = {
       'Популярная мексиканская закусочная с большими буррито, кесадильями, начос и домашним напитком орчата.',
     mrtStationRu: 'Метро Sun Yat-Sen Memorial Hall (Выход 1)',
     tagsRu: ['Буррито и кесадильи', 'Мексиканский стритфуд'],
-  },
-  'aunt-sus-pizza': {
-    nameRu: 'Пиццерия тетушки Су — Aunt Su’s Pizza House (蘇阿姨比薩屋)',
-    overviewRu:
-      'Легендарное заведение напротив Мемориала Сунь Ятсена (работает с 1991 года), знаменитое пышной пиццей с огромным слоем тягучего сыра и сочной жареной курицей.',
-    insiderTipRu:
-      'Хотя в названии слово «Пицца», абсолютно каждый столик заказывает баскет их фирменной хрустящей жареной курочки с картофельными дольками!',
-    mrtStationRu: 'Метро Sun Yat-Sen Memorial Hall (Выход 3)',
-    tagsRu: ['Пышная сырная пицца', 'Легендарная жареная курица'],
   },
 
   // 12. BRUNCH, VEGAN, EUROPEAN & BUFFETS
@@ -1222,13 +1199,6 @@ export const PLACE_TRANSLATIONS_RU: Record<string, PlaceTranslationRu> = {
   },
 
   // 13. CAFÉS, TEA HOUSES & DESSERTS
-  'cafe-costumice': {
-    nameRu: 'Кафе с двориком Costumice Café (Даань)',
-    overviewRu:
-      'Атмосферное кафе с зеленым внутренним двориком в тихом переулке Восточного квартала: фильтр-кофе, домашние десерты и уютные вечера.',
-    mrtStationRu: 'Метро Zhongxiao Dunhua (Выход 2)',
-    tagsRu: ['Уютный дворик', 'Работает допоздна', 'Кофе и десерты'],
-  },
   'barista-ray-coffee': {
     nameRu: 'Кофейня Barista Ray Coffee — Кофе с гуавой (睿咖啡)',
     overviewRu:
@@ -1272,20 +1242,6 @@ export const PLACE_TRANSLATIONS_RU: Record<string, PlaceTranslationRu> = {
       'Фирменная тайваньская десертная с жевательными шариками из таро и батата, травяным желе сяньцао, тофу-пудингом и струганым льдом.',
     mrtStationRu: 'Метро Zhongxiao Xinsheng (Выход 1)',
     tagsRu: ['Шарики из таро', 'Травяное желе и лед', 'Тайваньский десерт'],
-  },
-  'meow-house-cat-cafe': {
-    nameRu: 'Котокафе Meow House (喵喵屋中途貓咪咖啡廳)',
-    overviewRu:
-      'Доброе котокафе с вафлями, панини и напитками, где живут спасенные ласковые котики, которым ищут новый дом.',
-    mrtStationRu: 'Метро Zhongxiao Xinsheng',
-    tagsRu: ['Котокафе', 'Вафли и кофе', 'Уютно'],
-  },
-  'museum-50-coffee': {
-    nameRu: 'Ретро-кафе Museum 50 Coffee (50年代博物館咖啡)',
-    overviewRu:
-      'Ностальгическое кафе-музей 1950-х годов, полное винтажных игрушек, пластинок и плакатов, где подают домашние тайваньские обеды и кофе из сифона.',
-    mrtStationRu: 'Метро Sun Yat-Sen Memorial Hall / Taipei 101',
-    tagsRu: ['Музей ретро 1950-х', 'Кофе в сифоне', 'Необычное место'],
   },
   'youmeca-coffee': {
     nameRu: 'Кофейня и кондитерская YOUMECA (夢珈・夢卡朵)',
@@ -1646,7 +1602,7 @@ export const ITINERARIES_RU: CuratedItinerary[] = [
   {
     id: 'trip-day-06-dec-27',
     title: 'Вс 27 дек: Шифэнь, водопады и фонарики Цзюфэня',
-    subtitle: 'Перекус нугой с собой, небесные фонарики, побережье, вечерний Цзюфэнь и ужин у Тётушки Су.',
+    subtitle: 'Перекус нугой с собой, небесные фонарики, побережье, вечерний Цзюфэнь и ужин в Dubu House.',
     duration: '27 дек (День 6)',
     bestFor: 'Классическая поездка на весь день',
     themeColor: '#7C2D12',
@@ -1678,8 +1634,8 @@ export const ITINERARIES_RU: CuratedItinerary[] = [
       },
       {
         timeOfDay: '20:00 · Ужин вне дома',
-        placeId: 'aunt-sus-pizza',
-        activityNote: 'Возвращение в Тайбэй: хрустящая курочка и пицца Aunt Su’s (или Dubu House Songshan).',
+        placeId: 'dubu-house-songshan',
+        activityNote: 'Возвращение в Тайбэй: горячий корейский суп с тофу в Dubu House Songshan.',
       },
     ],
   },
@@ -1773,8 +1729,8 @@ export const ITINERARIES_RU: CuratedItinerary[] = [
       },
       {
         timeOfDay: '12:30 · Обед вне дома',
-        placeId: 'calcutta-indian-food',
-        activityNote: 'Баттер чикен, палак панир и чесночный наан в Calcutta Indian Food (или Haidilao Ximen).',
+        placeId: 'haidilao-ximen',
+        activityNote: 'Хого на 4 бульонах в Haidilao Ximen.',
       },
       {
         timeOfDay: '16:30 · Фестиваль света',
@@ -1831,7 +1787,7 @@ export const ITINERARIES_RU: CuratedItinerary[] = [
   {
     id: 'trip-day-11-jan-01',
     title: 'Пт 1 янв (Новый год): Поздний бранч и ловля креветок',
-    subtitle: 'Завтрак дома, ретро-кофейня Museum 50, обед в Seoraksan, крытая ловля креветок и изакая.',
+    subtitle: 'Завтрак дома, кафе Brownies, обед в Seoraksan, крытая ловля креветок и изакая.',
     duration: '1 янв (День 11)',
     bestFor: 'Восстановление и местный колорит',
     themeColor: '#047857',
@@ -1848,8 +1804,8 @@ export const ITINERARIES_RU: CuratedItinerary[] = [
       },
       {
         timeOfDay: '14:30 · Ретро-кофе',
-        placeId: 'museum-50-coffee',
-        activityNote: 'Сифонный кофе среди винтажных игрушек и плакатов 1950–60-х годов.',
+        placeId: 'brownies-xinyi',
+        activityNote: 'Уютный кофе прямо у вашего дома на Yixian Rd.',
       },
       {
         timeOfDay: '16:30 · Ловля креветок',
@@ -1858,8 +1814,8 @@ export const ITINERARIES_RU: CuratedItinerary[] = [
       },
       {
         timeOfDay: '19:30 · Ужин вне дома',
-        placeId: 'li-jun-izakaya',
-        activityNote: 'Якитори в Li Jun Izakaya (или японский ресторан Yamato в Чжуншане).',
+        placeId: 'yamato-japanese',
+        activityNote: 'Классический японский ужин в Yamato в Чжуншане.',
       },
     ],
   },
@@ -1943,8 +1899,8 @@ export const ITINERARIES_RU: CuratedItinerary[] = [
       },
       {
         timeOfDay: '10:30 · Спокойное утро',
-        placeId: 'meow-house-cat-cafe',
-        activityNote: 'Котокафе Meow House и десерты Meet Fresh в соседнем Syntrend.',
+        placeId: 'meet-fresh-syntrend',
+        activityNote: 'Тёплые тайваньские десерты с таро в Meet Fresh Syntrend.',
       },
       {
         timeOfDay: '12:30 · Обед вне дома',
@@ -2003,8 +1959,8 @@ export const ITINERARIES_RU: CuratedItinerary[] = [
       },
       {
         timeOfDay: '20:45 · Вечерний кофе и десерты во дворике',
-        placeId: 'cafe-costumice',
-        activityNote: 'Завершите вечер фильтр-кофе и домашним десертом в уютном зеленом дворике Costumice Café.',
+        placeId: 'youmeca-coffee',
+        activityNote: 'Завершите вечер японским фильтр-кофе и рулетом в YOUMECA.',
       },
     ],
   },
@@ -2113,8 +2069,8 @@ export const ITINERARIES_RU: CuratedItinerary[] = [
       },
       {
         timeOfDay: '20:00 · Сытный ужин в городе',
-        placeId: 'aunt-sus-pizza',
-        activityNote: 'Вернитесь в Тайбэй за легендарной хрустящей курочкой и пиццей у Тетушки Су (или в Dubu House Songshan).',
+        placeId: 'dubu-house-songshan',
+        activityNote: 'Вернитесь в Тайбэй за горячим корейским супом с тофу в Dubu House Songshan.',
       },
     ],
   },

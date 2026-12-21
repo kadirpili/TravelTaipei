@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "syncedAt": "2026-12-21T03:36:35.886Z",
-  "placesCount": 123,
+  "syncedAt": "2026-12-21T03:46:01.249Z",
+  "placesCount": 117,
   "savedIds": [
     "taipei-101",
     "din-tai-fung-101",
@@ -1283,26 +1283,6 @@
       ]
     },
     {
-      "id": "li-jun-izakaya",
-      "name": "Li Jun Izakaya & Zhongshan Izakaya Strip",
-      "chineseName": "狸君居酒屋 (＋儲藏酒 / Mura / GUGU)",
-      "macroCategory": "dining",
-      "subCategory": "Izakaya & Yakiniku",
-      "district": "Zhongshan",
-      "city": "Taipei",
-      "lat": 25.0512,
-      "lng": 121.5263,
-      "overview": "Top-rated Zhongshan izakaya anchor alongside cozy nearby alternatives Chu Cang Jiu, Mura on Linsen, and GUGU Yakitori.",
-      "googleMapsUrl": "https://maps.google.com/?q=Li+Jun+Izakaya+Taipei",
-      "mrtStation": "Zhongshan Station",
-      "priceTier": "$$",
-      "tags": [
-        "Zhongshan Alleys",
-        "Yakitori",
-        "Late Night Izakaya"
-      ]
-    },
-    {
       "id": "ootoya-unipresident",
       "name": "OOTOYA Japanese Home Cooking (Taipei City Hall / Uni-Ustyle B2)",
       "chineseName": "大戶屋 日本家庭料理 (統一時代台北店 / 市府轉運站)",
@@ -1712,26 +1692,6 @@
       ]
     },
     {
-      "id": "calcutta-indian-food",
-      "name": "Calcutta Indian Food",
-      "chineseName": "加爾各答印度料理",
-      "macroCategory": "dining",
-      "subCategory": "Indian, Thai & Vietnamese",
-      "district": "Wanhua",
-      "city": "Taipei",
-      "lat": 25.0442,
-      "lng": 121.5065,
-      "overview": "Cozy, warmly spiced Indian restaurant right in Ximending serving butter chicken, palak paneer, biryani, and freshly baked naan.",
-      "googleMapsUrl": "https://maps.google.com/?q=Calcutta+Indian+Food+Taipei",
-      "mrtStation": "Ximen Station",
-      "priceTier": "$$",
-      "tags": [
-        "Indian Curry",
-        "Ximending",
-        "Naan"
-      ]
-    },
-    {
       "id": "ms-indian-restaurant",
       "name": "Ms Indian Restaurant",
       "chineseName": "米斯印度餐廳",
@@ -1929,28 +1889,6 @@
         "Burritos & Quesadillas",
         "West Coast Mexican",
         "East District"
-      ]
-    },
-    {
-      "id": "aunt-sus-pizza",
-      "name": "Aunt Su's Pizza House",
-      "chineseName": "蘇阿姨比薩屋",
-      "macroCategory": "dining",
-      "subCategory": "Mexican, Burgers & Pizza",
-      "district": "Da'an",
-      "city": "Taipei",
-      "lat": 25.0398,
-      "lng": 121.5578,
-      "overview": "Legendary Taipei institution right across from Sun Yat-Sen Memorial Hall beloved since 1991 for ultra-thick cheesy deep-pan pizzas and juicy Taiwanese fried chicken.",
-      "googleMapsUrl": "https://maps.google.com/?q=蘇阿姨比薩屋",
-      "mrtStation": "Sun Yat-Sen Memorial Hall (Exit 3)",
-      "priceTier": "$$",
-      "insiderTip": "Even though Pizza is in the name, every table orders the 5-piece or 9-piece bucket of crispy fried chicken and potato wedges.",
-      "featured": true,
-      "tags": [
-        "Thick Pan Pizza",
-        "Legendary Fried Chicken",
-        "SYS Memorial Hall"
       ]
     },
     {
@@ -2198,27 +2136,6 @@
       ]
     },
     {
-      "id": "cafe-costumice",
-      "name": "Costumice Café",
-      "chineseName": "Costumice Café",
-      "macroCategory": "tea_cafe",
-      "subCategory": "Cafés & Specialty Coffee",
-      "district": "Da'an",
-      "city": "Taipei",
-      "lat": 25.0432,
-      "lng": 121.5528,
-      "overview": "Atmospheric East District courtyard café & evening lounge tucked behind Zhongxiao Dunhua, celebrated for pour-over coffee, handmade desserts, and bohemian patio seating.",
-      "googleMapsUrl": "https://maps.google.com/?q=Cafe+Costumice+Taipei",
-      "mrtStation": "Zhongxiao Dunhua Station (Exit 2)",
-      "priceTier": "$$",
-      "featured": true,
-      "tags": [
-        "Courtyard Patio",
-        "Late Night Café",
-        "Desserts"
-      ]
-    },
-    {
       "id": "barista-ray-coffee",
       "name": "Barista Ray Coffee",
       "chineseName": "Barista Ray Coffee 睿咖啡",
@@ -2342,26 +2259,6 @@
       ]
     },
     {
-      "id": "meow-house-cat-cafe",
-      "name": "Meow House Halfway Cat Cafe",
-      "chineseName": "喵喵屋中途貓咪咖啡廳",
-      "macroCategory": "tea_cafe",
-      "subCategory": "Cafés & Specialty Coffee",
-      "district": "Zhongzheng",
-      "city": "Taipei",
-      "lat": 25.0416,
-      "lng": 121.5382,
-      "overview": "Heartwarming rescue cat café serving waffles, paninis, and drinks in a clean, cozy play space supporting rescued cats awaiting adoption.",
-      "googleMapsUrl": "https://maps.google.com/?q=喵喵屋中途貓咪咖啡廳",
-      "mrtStation": "Zhongxiao Xinsheng Station",
-      "priceTier": "$",
-      "tags": [
-        "Rescue Cat Café",
-        "Light Meals",
-        "Animal Welfare"
-      ]
-    },
-    {
       "id": "capybara-knight-cafe",
       "name": "Capybara Knight Theme Café & Bakery",
       "chineseName": "水豚騎士 (土城水豚主題咖啡廳・拔把嘎逼・水豚燒)",
@@ -2414,26 +2311,6 @@
         "Animal Cafe",
         "Petting & Feeding",
         "Steps From Stay"
-      ]
-    },
-    {
-      "id": "museum-50-coffee",
-      "name": "Museum 50 Coffee",
-      "chineseName": "50年代博物館咖啡",
-      "macroCategory": "tea_cafe",
-      "subCategory": "Cafés & Specialty Coffee",
-      "district": "Xinyi",
-      "city": "Taipei",
-      "lat": 25.0352,
-      "lng": 121.5582,
-      "overview": "Nostalgic 1950s–60s Taiwanese retro museum café packed with vintage tin toys, vinyl posters, and collectibles alongside homestyle Taiwanese set meals and siphon coffee.",
-      "googleMapsUrl": "https://maps.google.com/?q=50年代博物館咖啡+台北",
-      "mrtStation": "Sun Yat-Sen Memorial Hall / Taipei 101",
-      "priceTier": "$",
-      "tags": [
-        "1950s Retro Museum",
-        "Siphon Coffee",
-        "Vintage Collectibles"
       ]
     },
     {
