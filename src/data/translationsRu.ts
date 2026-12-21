@@ -1365,24 +1365,6 @@ export const PLACE_TRANSLATIONS_RU: Record<string, PlaceTranslationRu> = {
       'Рядом с домом',
     ],
   },
-  'capybara-knight-cafe': {
-    nameRu: 'Кафе с капибарами Capybara Knight (水豚騎士)',
-    overviewRu:
-      'Самое знаменитое и популярное кафе с капибарами на Тайване! Здесь можно пить авторский кофе, латте или матча, пока дружелюбные гигантские капибары (Ба-ба и Га-би) и пушистые белые утки гуляют прямо между столиками. Главный хит — свежевыпеченные вафли в форме капибар (Capybara-yaki) с нежным заварным кремом и возможность покормить капибар сочной травой.',
-    insiderTipRu:
-      'Прямой поезд синей ветки метро Bannan Line от станций Taipei City Hall или Sun Yat-Sen Memorial Hall прямо до станции Haishan (выход 1, пешком 7 мин) без пересадок! Возьмите стаканчик свежей травы (NT$50), чтобы погладить и покормить капибар, и закажите фирменные вафли «капибара-яки» к кофе. На выходных рекомендуется бронировать столик заранее онлайн.',
-    mrtStationRu: 'Станция Haishan (Синяя ветка BL04, выход 1 — прямой поезд из Синьи, 7 мин пешком)',
-    recommendedDurationRu: '60–90 минут',
-    tagsRu: [
-      'Кафе с капибарами',
-      'Capybara Cafe',
-      'Кофейня с животными',
-      'Capybara Knight',
-      'Вафли капибары',
-      'Синяя ветка без пересадок',
-      'Кормление капибар',
-    ],
-  },
   'capybara-house-xinyi': {
     nameRu: 'Кафе и сад с капибарами Capybara House (水豚屋・信義)',
     overviewRu:
@@ -1632,10 +1614,10 @@ export const ITINERARIES_RU: CuratedItinerary[] = [
   },
   {
     id: 'trip-day-05-dec-26',
-    title: 'Сб 26 дек: Capybara Knight и Christmasland в Баньцяо',
-    subtitle: 'Прямая синяя ветка до кафе с капибарами, обед, световое шоу Christmasland и теппаньяки.',
+    title: 'Сб 26 дек: Парк Суншань и Christmasland в Баньцяо',
+    subtitle: 'Утренняя прогулка у дома, обед в Баньцяо, световое шоу Christmasland и теппаньяки.',
     duration: '26 дек (День 5)',
-    bestFor: 'Капибары · Финальная неделя Christmasland',
+    bestFor: 'Финальные выходные Christmasland',
     themeColor: '#1D4ED8',
     stops: [
       {
@@ -1644,9 +1626,9 @@ export const ITINERARIES_RU: CuratedItinerary[] = [
         activityNote: 'Тёплое густое соевое молоко из Yes me + ананасовые пирожные с желтком ChiaTe Fenghuangsu.',
       },
       {
-        timeOfDay: '10:30 · Кафе с капибарами',
-        placeId: 'capybara-knight-cafe',
-        activityNote: 'Прямой поезд синей ветки от City Hall до Haishan (BL04) — кормление капибар и вафли Capybara-yaki.',
+        timeOfDay: '10:15 · Прогулка у дома',
+        placeId: 'songshan-cultural-park',
+        activityNote: 'Спокойная прогулка по саду Барокко перед поездкой по синей ветке в Баньцяо.',
       },
       {
         timeOfDay: '13:00 · Обед вне дома',

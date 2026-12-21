@@ -1,0 +1,480 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Taipei Wayfinder//Trip Calendar RU//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Тайбэй 2026–2027 (Рейсы и План)
+X-WR-TIMEZONE:Asia/Taipei
+BEGIN:VEVENT
+UID:checkin-ala-dec21@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART:20261221T132000Z
+DTEND:20261221T142000Z
+SUMMARY:🧳 Регистрация в аэропорту Алматы (A
+ LA T2) — рейс CA 800
+LOCATION:Международный аэропорт Алматы\, Те
+ рминал 2 (ALA)
+DESCRIPTION:Приезжайте минимум за 3 часа до вы
+ лета (21:20 местн.).\nНе забудьте загранпас
+ порта\, визы и посадочные.\n\nБронь Farera Orde
+ r ID: 25008047 | Код брони (PNR): NKGH0S\nАвиакомпани
+ я: Air China (Эконом)\nПассажиры:\n- Elnura Abdimanap Ky
+ zy (взр.\, 13.05.1991)\n- Rafiia Zholdubaeva (реб.\, 14.06.2015)\n
+ - Rayana Narmamatova (реб.\, 07.04.2015)\nКонтакт: elnurabdima
+ napkyzy@gmail.com / +996 0505 231 267\nСтоимость: USD 1\,548.81
+  (VISA\, 31 окт. 2026)
+BEGIN:VALARM
+TRIGGER:-PT120M
+ACTION:DISPLAY
+DESCRIPTION:🧳 Регистрация в аэропорту Алмат
+ ы (ALA T2) — рейс CA 800
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🧳 Регистрация в аэропорту Алмат
+ ы (ALA T2) — рейс CA 800
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:flight-ca800-ala-pek@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART:20261221T162000Z
+DTEND:20261221T212000Z
+SUMMARY:✈️ Вылет CA 800: Алматы (ALA T2) → Пекин (P
+ EK T3)
+LOCATION:Аэропорт Алматы (ALA)\, Терминал 2 → П
+ екин (PEK)\, Терминал 3
+DESCRIPTION:Рейс: Air China CA 800 (Эконом) | Длительн
+ ость: 5ч\nВылет: 21 дек. 2026\, 21:20 (местн. врем
+ я Алматы)\, Терминал 2\nПрилёт: 22 дек. 2026\, 0
+ 5:20 (местн. время Пекина)\, Терминал 3\nПер
+ есадка в Пекине (PEK T3): 2ч 50м до рейса CA 185 (
+ 08:10)\n\nБронь Farera Order ID: 25008047 | Код брони (PNR)
+ : NKGH0S\nАвиакомпания: Air China (Эконом)\nПасса
+ жиры:\n- Elnura Abdimanap Kyzy (взр.\, 13.05.1991)\n- Rafiia Zhol
+ dubaeva (реб.\, 14.06.2015)\n- Rayana Narmamatova (реб.\, 07.04.20
+ 15)\nКонтакт: elnurabdimanapkyzy@gmail.com / +996 0505 231 267\n
+ Стоимость: USD 1\,548.81 (VISA\, 31 окт. 2026)
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:✈️ Вылет CA 800: Алматы (ALA T2) → Пеки
+ н (PEK T3)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:✈️ Вылет CA 800: Алматы (ALA T2) → Пеки
+ н (PEK T3)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:layover-pek-dec22@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART:20261221T212000Z
+DTEND:20261222T001000Z
+SUMMARY:⏱ Пересадка в Пекине (PEK\, Терминал 3)
+  — 2ч 50м
+LOCATION:Beijing Capital Airport (PEK)\, Терминал 3
+DESCRIPTION:Прилёт CA 800 в 05:20 → Вылет CA 185 в 08:10 (
+ Терминал 3).\nСледуйте указателям Internationa
+ l Transit / выходу на посадку.\nPNR: NKGH0S | Order ID: 2
+ 5008047
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⏱ Пересадка в Пекине (PEK\, Термина
+ л 3) — 2ч 50м
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:flight-ca185-pek-tpe@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART:20261222T001000Z
+DTEND:20261222T034000Z
+SUMMARY:✈️ Вылет CA 185: Пекин (PEK T3) → Тайбэй (T
+ PE T2)
+LOCATION:Пекин (PEK)\, Терминал 3 → Тайбэй Таою
+ ань (TPE)\, Терминал 2
+DESCRIPTION:Рейс: Air China CA 185 (Эконом) | Длительн
+ ость: 3ч 30м\nВылет: 22 дек. 2026\, 08:10 (местн. П
+ екин)\, Терминал 3\nПрилёт: 22 дек. 2026\, 11:40 (
+ местн. Тайбэй)\, Терминал 2\nЖильё: район 
+ Синьи\, пер. 42 ул. Исянь (逸仙路42巷)\, рядом 
+ с Brownies\n\nБронь Farera Order ID: 25008047 | Код брони 
+ (PNR): NKGH0S\nАвиакомпания: Air China (Эконом)\nПа
+ ссажиры:\n- Elnura Abdimanap Kyzy (взр.\, 13.05.1991)\n- Rafii
+ a Zholdubaeva (реб.\, 14.06.2015)\n- Rayana Narmamatova (реб.\, 07
+ .04.2015)\nКонтакт: elnurabdimanapkyzy@gmail.com / +996 0505 231 
+ 267\nСтоимость: USD 1\,548.81 (VISA\, 31 окт. 2026)
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:✈️ Вылет CA 185: Пекин (PEK T3) → Тайбэ
+ й (TPE T2)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:checkin-tpe-jan05@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART:20270105T074500Z
+DTEND:20270105T084500Z
+SUMMARY:🧳 Выезд и регистрация в аэропорту 
+ Тайбэй (TPE T2) — рейс CA 190
+LOCATION:Аэропорт Тайбэй Таоюань (TPE)\, Терми
+ нал 2
+DESCRIPTION:Приезжайте минимум за 3 часа до вы
+ лета (18:45 местн.).\nИз Синьи (Yixian Rd) до TPE T2 ~
+ 45–60 мин на такси или метро Airport MRT.\n\nБро
+ нь Farera Order ID: 25008047 | Код брони (PNR): NKGH0S\nАви
+ акомпания: Air China (Эконом)\nПассажиры:\n- Eln
+ ura Abdimanap Kyzy (взр.\, 13.05.1991)\n- Rafiia Zholdubaeva (реб.
+ \, 14.06.2015)\n- Rayana Narmamatova (реб.\, 07.04.2015)\nКонта
+ кт: elnurabdimanapkyzy@gmail.com / +996 0505 231 267\nСтоимост
+ ь: USD 1\,548.81 (VISA\, 31 окт. 2026)
+BEGIN:VALARM
+TRIGGER:-PT120M
+ACTION:DISPLAY
+DESCRIPTION:🧳 Выезд и регистрация в аэропорт
+ у Тайбэй (TPE T2) — рейс CA 190
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🧳 Выезд и регистрация в аэропорт
+ у Тайбэй (TPE T2) — рейс CA 190
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:flight-ca190-tpe-pek@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART:20270105T104500Z
+DTEND:20270105T142000Z
+SUMMARY:✈️ Вылет CA 190: Тайбэй (TPE T2) → Пекин (P
+ EK T3)
+LOCATION:Тайбэй Таоюань (TPE)\, Терминал 2 → Пе
+ кин (PEK)\, Терминал 3
+DESCRIPTION:Рейс: Air China CA 190 (Эконом) | Длительн
+ ость: 3ч 35м\nВылет: 05 янв. 2027\, 18:45 (местн. Т
+ айбэй)\, Терминал 2\nПрилёт: 05 янв. 2027\, 22:20 
+ (местн. Пекин)\, Терминал 3\n⚠️ ВАЖНО: Ноч
+ ная пересадка 18ч 45м до CA 799 (06 янв. 17:05). Пр
+ оверьте транзитную визу и отель!\n\nБрон
+ ь Farera Order ID: 25008047 | Код брони (PNR): NKGH0S\nАвиа
+ компания: Air China (Эконом)\nПассажиры:\n- Elnur
+ a Abdimanap Kyzy (взр.\, 13.05.1991)\n- Rafiia Zholdubaeva (реб.\,
+  14.06.2015)\n- Rayana Narmamatova (реб.\, 07.04.2015)\nКонтак
+ т: elnurabdimanapkyzy@gmail.com / +996 0505 231 267\nСтоимость
+ : USD 1\,548.81 (VISA\, 31 окт. 2026)
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:✈️ Вылет CA 190: Тайбэй (TPE T2) → Пеки
+ н (PEK T3)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:✈️ Вылет CA 190: Тайбэй (TPE T2) → Пеки
+ н (PEK T3)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:layover-pek-jan05-06@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART:20270105T142000Z
+DTEND:20270106T090500Z
+SUMMARY:⚠️ Ночная пересадка в Пекине (PEK\, Т
+ ерминал 3) — 18ч 45м
+LOCATION:Beijing Capital Airport (PEK)\, Терминал 3
+DESCRIPTION:Прилёт CA 190: 05 янв. 2027\, 22:20 (T3)\nВылет
+  CA 799: 06 янв. 2027\, 17:05 (T3)\nПроверьте заранее
+  правила транзитной визы в Китай (24/240ч) 
+ и транзитный отель Air China!\nPNR: NKGH0S | Order ID: 2
+ 5008047
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:⚠️ Ночная пересадка в Пекине (PEK\,
+  Терминал 3) — 18ч 45м
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:flight-ca799-pek-ala@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART:20270106T090500Z
+DTEND:20270106T151000Z
+SUMMARY:✈️ Вылет CA 799: Пекин (PEK T3) → Алматы (A
+ LA T2)
+LOCATION:Пекин (PEK)\, Терминал 3 → Аэропорт Ал
+ маты (ALA)\, Терминал 2
+DESCRIPTION:Рейс: Air China CA 799 (Эконом) | Длительн
+ ость: 6ч 5м\nВылет: 06 янв. 2027\, 17:05 (местн. Пе
+ кин)\, Терминал 3\nПрилёт: 06 янв. 2027\, 20:10 (м
+ естн. Алматы)\, Терминал 2\n\nБронь Farera Order 
+ ID: 25008047 | Код брони (PNR): NKGH0S\nАвиакомпания
+ : Air China (Эконом)\nПассажиры:\n- Elnura Abdimanap Kyzy
+  (взр.\, 13.05.1991)\n- Rafiia Zholdubaeva (реб.\, 14.06.2015)\n- 
+ Rayana Narmamatova (реб.\, 07.04.2015)\nКонтакт: elnurabdimana
+ pkyzy@gmail.com / +996 0505 231 267\nСтоимость: USD 1\,548.81 (
+ VISA\, 31 окт. 2026)
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:✈️ Вылет CA 799: Пекин (PEK T3) → Алмат
+ ы (ALA T2)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:✈️ Вылет CA 799: Пекин (PEK T3) → Алмат
+ ы (ALA T2)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:day-20261222@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:День 1 (Вт): Прилёт 11:40\, Синьи\, капиба
+ ры и Mayur
+LOCATION:Тайбэй · Синьи (Yixian Rd\, Lane 42)
+DESCRIPTION:11:40 — Прилёт в TPE Терминал 2 (рейс CA
+  185).\nЗаселение: Синьи\, Yixian Rd\, Lane 42 (у Brownie
+ s).\nОбед: OOTOYA (Taipei City Hall / Uni-Ustyle B2).\nПосле о
+ беда: Capybara House & Garden Cafe (5 мин пешком от до
+ ма) и рождественские огни Синьи.\nУжин: Ma
+ yur Indian Kitchen MIK-1 (рядом с Тайбэй 101).\nВечер (
+ по желанию): массаж стоп 6 Star (9 мин пешко
+ м).
+END:VEVENT
+BEGIN:VEVENT
+UID:day-20261223@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:День 2 (Ср\, будни): Din Tai Fung\, Юнкан и Ма
+ окун
+LOCATION:Тайбэй · Синьи (Yixian Rd\, Lane 42)
+DESCRIPTION:Завтрак дома: нуга-крекеры (подог
+ реть 5–8 сек) + чай.\nОбед (11:15\, без выходн
+ ой очереди!): Din Tai Fung Xinsheng Flagship + закупка 
+ нуга-крекеров Saint Peter / Laetitia.\nДень (16:00): к
+ анатная дорога Maokong Crystal Cabin (стеклянный 
+ пол) и чай на горных террасах.\nУжин: лап
+ ша на чайном масле в Маокуне или Miznon Taipei
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:day-20261224@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:День 3 (Чт\, будни): ChiaTe\, мастер-класс
+ ы DIY и Тайбэй 101
+LOCATION:Тайбэй · Синьи (Yixian Rd\, Lane 42)
+DESCRIPTION:Завтрак дома: круассаны Costco / кофе
+ .\nУтро (08:30): ChiaTe Bakery (ананасовые пирожны
+ е и Fenghuangsu — в будни короче очередь!).\nДе
+ нь: мастер-классы DIY в Eslite Songyan (стекло\, т
+ афтинг\, керамика) или Wooderful Life.\nОбед: Zhuji
+  / Jhuji (Xinyi A13) + бабл-ти Chun Shui Tang A9.\nУжин (Со
+ чельник): Fujin Tree Taiwanese Cuisine 101.
+END:VEVENT
+BEGIN:VEVENT
+UID:day-20261225@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:День 4 (Пт): Дихуа\, массаж ножами и Pier
+  5
+LOCATION:Тайбэй · Синьи (Yixian Rd\, Lane 42)
+DESCRIPTION:Завтрак дома: тост Zhen Fang + нуга.\nУт
+ ро: историческая улица Дихуа и чайная ф
+ абрика Wang Tea (1890).\nОбед: Chang’s Beef Noodle или Mo
+ on Moon Food.\nДень: массаж ножами Дао-Ляо (Taipei
+  City Mall\, выход Y16) → закат на Dadaocheng Wharf Pier 5
+ .\nУжин: Haidilao Q Square (ранний ужин 17:30).
+END:VEVENT
+BEGIN:VEVENT
+UID:day-20261226@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:День 5 (Сб): Christmasland в Баньцяо
+LOCATION:Тайбэй · Синьи (Yixian Rd\, Lane 42)
+DESCRIPTION:Завтрак дома: соевое молоко Yes me + 
+ пирожное ChiaTe.\nОбед: NextDoor Brunch Banqiao.\nВечер
+  (16:30–19:00\, финальные выходные!): New Taipei City
+  Christmasland — 3D-лазерное шоу и инсталляции 
+ Kanahei.\nУжин: Chamonix Teppanyaki Banqiao или Lukas Tree.
+END:VEVENT
+BEGIN:VEVENT
+UID:day-20261227@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:День 6 (Вс): Спокойный день в парках С
+ иньи
+LOCATION:Тайбэй · Синьи (Yixian Rd\, Lane 42)
+DESCRIPTION:Завтрак дома: кофе и выпечка.\nДен
+ ь: Мемориал Сунь Ятсена\, парк Суншань\, 
+ ретро-кафе Museum 50.\nВечер: массаж стоп 6 Star
+  Foot Massage.\nОбед/ужин: местные места без бо
+ льших очередей в Синьи.
+END:VEVENT
+BEGIN:VEVENT
+UID:day-20261228@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:День 7 (Пн\, будни): Тайчжун — парк Lihpa
+ o Land
+LOCATION:Тайбэй · Синьи (Yixian Rd\, Lane 42)
+DESCRIPTION:Завтрак дома: ранний кофе + нуга-к
+ рекеры с собой в поезд HSR.\nВесь день (буд
+ ний день — минимальные очереди на аттр
+ акционы!): курорт Lihpao Land Resort (Sky Dream\, аутл
+ ет).\nОбед: в Lihpao Outlet Mall.\nУжин в Тайбэе: Dubu
+  House Breeze Taipei Station или Hachiyo Izakaya.
+END:VEVENT
+BEGIN:VEVENT
+UID:day-20261229@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:День 8 (Вт\, будни): Шифэнь\, водопады 
+ и Цзюфэнь
+LOCATION:Тайбэй · Синьи (Yixian Rd\, Lane 42)
+DESCRIPTION:Завтрак дома: кофе\, банан и нуга-к
+ рекеры с собой.\nДень (будни — без давки 
+ выходного дня!): небесные фонарики в Шиф
+ энь → водопад Шифэнь → Золотой водопад
+  и море Инь-Ян → красные фонарики Цзюфэ
+ ня на закате.\nУжин: Aunt Su’s Pizza House (Даань) 
+ или Dubu House Songshan.
+END:VEVENT
+BEGIN:VEVENT
+UID:day-20261230@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:День 9 (Ср\, будни): Capybara Knight\, Симыньд
+ ин и Жаохэ
+LOCATION:Тайбэй · Синьи (Yixian Rd\, Lane 42)
+DESCRIPTION:Завтрак дома: даньбин Yes me + чай.\nУ
+ тро (будни!): прямая синяя ветка до Haishan (B
+ L04) → Capybara Knight Theme Café (капибары и вафли Cap
+ ybara-yaki).\nОбед: Calcutta Indian Food (Симыньдин) + та
+ йваньское мытьё головы сидя (台式坐洗).\nВ
+ ечер (17:30–19:30): ночной рынок Жаохэ (перцо
+ вые булочки Мишлен\, папайя с молоком).
+END:VEVENT
+BEGIN:VEVENT
+UID:day-20261231@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:День 10 (Чт\, Новый год!): Салют Тайбэй 
+ 101 и концерт у Мэрии
+LOCATION:Тайбэй · Синьи (Yixian Rd\, Lane 42)
+DESCRIPTION:Завтрак дома: рулет YOUMECA + кофе + Chia
+ Te.\nОбед (11:15\, пораньше!): Din Tai Fung Taipei 101.\nД
+ ень (13:00–17:00): открытые саундчеки концер
+ та на площади у Мэрии.\nРанний ужин (17:30): 
+ Jhujian Stone Hot Pot.\nПолночь (00:00): 6-минутный са
+ лют Тайбэй 101 (вставать у Мемориала Сунь
+  Ятсена — без дыма!)\, потом 10 мин пешком 
+ домой!
+END:VEVENT
+BEGIN:VEVENT
+UID:day-20270101@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:День 11 (Пт\, Новый год): Поздний бранч
+  и ловля креветок
+LOCATION:Тайбэй · Синьи (Yixian Rd\, Lane 42)
+DESCRIPTION:Завтрак дома: ленивый бранч (круа
+ ссаны\, яйца\, фрукты\, кофе).\nОбед: TRIPLE T Bu
+ rger (Синьи) или Seoraksan.\nВечер: крытый клуб 
+ ловли креветок Quan Jia Le (запеките улов в с
+ оли!) → ужин Li Jun Izakaya.
+END:VEVENT
+BEGIN:VEVENT
+UID:day-20270102@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:День 12 (Сб): Парк Даань\, кофе и Гунгу
+ ань
+LOCATION:Тайбэй · Синьи (Yixian Rd\, Lane 42)
+DESCRIPTION:Завтрак дома: выпечка Rain Man + кофе.\
+ nДень: Лесопарк Даань → кофе с гуавой Bari
+ sta Ray → район NTU / Гунгуань.\nУжин: Pàng Taqueria
+  или Second Floor Cafe NTNU.
+END:VEVENT
+BEGIN:VEVENT
+UID:day-20270103@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:День 13 (Вс): Зоопарк\, котокафе и фина
+ л огней Синьи
+LOCATION:Тайбэй · Синьи (Yixian Rd\, Lane 42)
+DESCRIPTION:Завтрак дома: круассаны Costco + чай.\
+ nДень: Тайбэйский зоопарк (большие панд
+ ы!) → котокафе Meow House.\nОбед: YOUMECA Restaurant.\nВ
+ ечер: последний вечер рождественских о
+ гней Синьи.
+END:VEVENT
+BEGIN:VEVENT
+UID:day-20270104@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:День 14 (Пн\, будни): Янминшань\, Бэйто
+ у и закат в Даньшуе
+LOCATION:Тайбэй · Синьи (Yixian Rd\, Lane 42)
+DESCRIPTION:Завтрак дома: даньбин и соевое мо
+ локо Yes me.\nДень (спокойный понедельник п
+ осле праздников!): вулканы Янминшань → 
+ термальная долина Бэйтоу → закат на на
+ бережной Даньшуя.\nПрощальный ужин: Shabu O
+ ng или Kanpai Classic Xinyi.
+END:VEVENT
+BEGIN:VEVENT
+UID:day-20270105@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:День 15 (Вт): Утренние сувениры и выле
+ т 18:45 (TPE T2)
+LOCATION:Тайбэй · Синьи (Yixian Rd\, Lane 42)
+DESCRIPTION:Завтрак дома: Yes me / любимые нуга-к
+ рекеры.\nУтро: финальный шопинг (ChiaTe / Sugar
+  & Spice в Тайбэй 101 B1) и чай в Hermit’s Hut.\n15:00–1
+ 5:30: выезд в аэропорт Тайбэй Таоюань (TPE)\,
+  Терминал 2.\n18:45: вылет CA 190 → Пекин (PEK T3).
+END:VEVENT
+BEGIN:VEVENT
+UID:recheck-air-china-jan02@taipei-wayfinder
+DTSTAMP:20261221T031432Z
+DTSTART:20270102T040000Z
+DTEND:20270102T043000Z
+SUMMARY:✅ Проверить расписание и терминалы
+  Air China (CA 190 / CA 799)
+LOCATION:Сайт Air China / Farera MyArea
+DESCRIPTION:За 3 дня до вылета 05 янв. перепрове
+ рьте время вылета\, терминалы\, нормы ба
+ гажа и транзитную визу в Пекин (18ч 45м но
+ чная пересадка).\nPNR: NKGH0S | Farera Order ID: 25008047
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:✅ Проверить расписание и термина
+ лы Air China (CA 190 / CA 799)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

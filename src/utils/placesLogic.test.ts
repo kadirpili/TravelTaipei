@@ -611,14 +611,8 @@ test('Mayur Indian Kitchen close to Taipei 101 exists, is in Xinyi, and matches 
   }
 });
 
-test('Capybara coffee shops (Capybara Knight & Capybara House Xinyi) exist and match typo-tolerant queries', () => {
+test('Capybara House Xinyi exists and matches typo-tolerant queries', () => {
   const xinyiBase = BASE_LOCATIONS.find((b) => b.id === 'xinyi-brownies-stay')!;
-
-  const knight = PLACES_DATA.find((p) => p.id === 'capybara-knight-cafe');
-  assert.ok(knight, 'Expected capybara-knight-cafe in PLACES_DATA');
-  assert.equal(knight.macroCategory, 'tea_cafe');
-  assert.equal(knight.subCategory, 'Cafés & Specialty Coffee');
-  assert.ok(knight.featured);
 
   const house = PLACES_DATA.find((p) => p.id === 'capybara-house-xinyi');
   assert.ok(house, 'Expected capybara-house-xinyi in PLACES_DATA');
@@ -659,7 +653,7 @@ test('Capybara coffee shops (Capybara Knight & Capybara House Xinyi) exist and m
       lang: 'ru',
     });
     assert.ok(
-      res.some((p) => p.id === 'capybara-knight-cafe' || p.id === 'capybara-house-xinyi'),
+      res.some((p) => p.id === 'capybara-house-xinyi'),
       `Expected capybara place to match query "${query}"`
     );
   }
