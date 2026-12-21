@@ -119,6 +119,7 @@ export const UI_STRINGS = {
     navSnacks: 'Что попробовать (Снэки и Боба)',
     navEvents: '🎉 События (22 дек–7 янв)',
     navActivities: '💆 Активности',
+    navFlights: '✈️ Рейсы',
     savedTripBtn: (count: number) => `Избранное (${count})`,
     viewingSavedBtn: (count: number) => `Избранное (${count}) ✓`,
     searchPlaceholder: (count: number) =>
@@ -230,6 +231,7 @@ export const UI_STRINGS = {
     navSnacks: 'Must-Try Snacks',
     navEvents: '🎉 Events (Dec 22–Jan 7)',
     navActivities: '💆 Activities',
+    navFlights: '✈️ Flights',
     savedTripBtn: (count: number) => `Saved Trip (${count})`,
     viewingSavedBtn: (count: number) => `Viewing Saved (${count})`,
     searchPlaceholder: (count: number) =>

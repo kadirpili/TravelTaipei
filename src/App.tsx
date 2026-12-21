@@ -33,6 +33,7 @@ import { ToursView } from './components/ToursView';
 import { SnacksView } from './components/SnacksView';
 import { EventsView } from './components/EventsView';
 import { ActivitiesView } from './components/ActivitiesView';
+import { FlightsView } from './components/FlightsView';
 import { BOOKABLE_TOURS } from './data/toursData';
 import { MUST_TRY_SNACKS } from './data/snacksData';
 import { FESTIVE_EVENTS } from './data/eventsData';
@@ -69,7 +70,8 @@ type ActiveTab =
   | 'events'
   | 'activities'
   | 'itineraries'
-  | 'tours';
+  | 'tours'
+  | 'flights';
 type MobileLayoutMode = 'split' | 'list' | 'map';
 type QuickPresetId =
   | 'all'
@@ -309,6 +311,12 @@ export default function App() {
       return allEnrichedPlaces.filter((p) => stopIds.has(p.id));
     }
 
+    if (activeTab === 'flights') {
+      return allEnrichedPlaces.filter(
+        (p) => p.id === 'my-stay-xinyi-brownies' || p.id === 'taipei-101'
+      );
+    }
+
     return filterAndSortPlaces(placesSource, {
       macroCategory: effectiveMacroCategory,
       subCategory,
@@ -442,6 +450,9 @@ export default function App() {
       if (currentActivity.placeIds[0]) {
         setSelectedPlaceId(currentActivity.placeIds[0]);
       }
+    }
+    if (tab === 'flights') {
+      setSelectedPlaceId('my-stay-xinyi-brownies');
     }
   };
 
@@ -684,6 +695,17 @@ export default function App() {
           >
             {t.navItineraries}
           </button>
+          <button
+            type="button"
+            onClick={() => handleTabChange('flights')}
+            className={`py-1 transition-colors whitespace-nowrap shrink-0 border-b-2 ${
+              activeTab === 'flights'
+                ? 'border-sky-700 text-sky-900 font-bold'
+                : 'border-transparent text-sky-900 hover:text-slate-900 font-semibold'
+            }`}
+          >
+            {t.navFlights}
+          </button>
         </nav>
 
         {/* Zone 3: Language Switcher + Primary Saved Action Button */}
@@ -727,7 +749,8 @@ export default function App() {
                 activeTab === 'tours' ||
                 activeTab === 'snacks' ||
                 activeTab === 'events' ||
-                activeTab === 'activities'
+                activeTab === 'activities' ||
+                activeTab === 'flights'
               ) {
                 setActiveTab('all');
               }
@@ -763,6 +786,7 @@ export default function App() {
             { id: 'tea_nightlife', label: t.navTeaBars },
             { id: 'tours', label: t.navTours },
             { id: 'itineraries', label: t.navItineraries },
+            { id: 'flights', label: t.navFlights },
           ] as Array<{ id: ActiveTab; label: string }>
         ).map((tab) => {
           const isCurrent = activeTab === tab.id && !(tab.id === 'all' && savedOnly);
@@ -1319,6 +1343,16 @@ export default function App() {
                 onSelectPlaceOnMap={handleSelectPlaceOnMap}
                 onOpenPlaceDetail={(place) => setDetailModalPlace(place)}
                 lang={lang}
+              />
+            ) : activeTab === 'flights' ? (
+              <FlightsView
+                lang={lang}
+                onFocusHomeBase={() => {
+                  const home = allEnrichedPlaces.find(
+                    (p) => p.id === 'my-stay-xinyi-brownies'
+                  );
+                  if (home) handleSelectPlaceOnMap(home);
+                }}
               />
             ) : (
               <div>

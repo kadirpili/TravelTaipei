@@ -24,6 +24,7 @@ import { filterMustTrySnacks, MUST_TRY_SNACKS } from '../data/snacksData';
 import { FESTIVE_EVENTS, filterFestiveEvents } from '../data/eventsData';
 import { TAIWAN_ACTIVITIES, filterTaiwanActivities } from '../data/activitiesData';
 import { TAIPEI_MRT_LINES, TAIPEI_MRT_STATIONS } from '../data/taipeiMrtData';
+import { FLIGHT_BOOKING } from '../data/flightsData';
 
 test('dataset integrity: all places have valid coordinates, Google Maps links, Russian translations, and local photographs', () => {
   assert.ok(PLACES_DATA.length >= 65, `Expected at least 65 places, got ${PLACES_DATA.length}`);
@@ -683,6 +684,25 @@ test('saved 14-day itinerary (Dec 22 – Jan 4) exists in EN and RU, starts at h
       assert.ok(validIds.has(stop.placeId), `RU ${ruDays[i].id} missing ${stop.placeId}`);
     }
   }
+});
+
+test('FLIGHT_BOOKING contains confirmed Farera / Air China itinerary and all 3 passengers', () => {
+  assert.equal(FLIGHT_BOOKING.orderId, '25008047');
+  assert.equal(FLIGHT_BOOKING.pnr, 'NKGH0S');
+  assert.equal(FLIGHT_BOOKING.segments.length, 4);
+  assert.deepEqual(
+    FLIGHT_BOOKING.segments.map((s) => s.flightNumber),
+    ['CA 800', 'CA 185', 'CA 190', 'CA 799']
+  );
+  assert.equal(FLIGHT_BOOKING.passengers.length, 3);
+  assert.deepEqual(
+    FLIGHT_BOOKING.passengers.map((p) => p.fullName),
+    ['Elnura Abdimanap Kyzy', 'Rafiia Zholdubaeva', 'Rayana Narmamatova']
+  );
+  assert.equal(FLIGHT_BOOKING.segments[0].departureCode, 'ALA');
+  assert.equal(FLIGHT_BOOKING.segments[1].arrivalCode, 'TPE');
+  assert.equal(FLIGHT_BOOKING.segments[2].departureCode, 'TPE');
+  assert.equal(FLIGHT_BOOKING.segments[3].arrivalCode, 'ALA');
 });
 
 
