@@ -1762,22 +1762,6 @@ export const PLACES_DATA: PlaceItem[] = [
     featured: true,
     tags: ['Thick Pan Pizza', 'Legendary Fried Chicken', 'SYS Memorial Hall'],
   },
-  {
-    id: 'triple-t-burger',
-    name: 'TRIPLE T Burger / Dessert',
-    chineseName: 'TRIPLE T 漢堡甜點',
-    macroCategory: 'dining',
-    subCategory: 'Mexican, Burgers & Pizza',
-    district: 'Xinyi',
-    city: 'Taipei',
-    lat: 25.0392,
-    lng: 121.5618,
-    overview: 'Casual Xinyi eatery smashing juicy gourmet beef burgers alongside indulgent milkshakes and house-made sweet desserts.',
-    googleMapsUrl: 'https://maps.google.com/?q=TRIPLE+T+burger+dessert+Taipei',
-    mrtStation: 'Sun Yat-Sen Memorial Hall / City Hall',
-    priceTier: '$$',
-    tags: ['Smash Burgers', 'Desserts', 'Xinyi'],
-  },
 
   // ==========================================
   // 12. BRUNCH, VEGAN, EUROPEAN & BUFFETS
@@ -2804,7 +2788,7 @@ export const CURATED_ITINERARIES: CuratedItinerary[] = [
   {
     id: 'trip-day-11-jan-01',
     title: 'Fri Jan 1 (New Year’s Day): Slow Brunch & Shrimp Fishing',
-    subtitle: 'Late home brunch, Museum 50 Coffee, TRIPLE T lunch, indoor shrimp fishing & Zhongshan izakaya.',
+    subtitle: 'Late home brunch, Museum 50 Coffee, Seoraksan lunch, indoor shrimp fishing & Zhongshan izakaya.',
     duration: 'Jan 1 (Day 11)',
     bestFor: 'Easy Recovery & Local Nightlife',
     themeColor: '#047857',
@@ -2816,8 +2800,8 @@ export const CURATED_ITINERARIES: CuratedItinerary[] = [
       },
       {
         timeOfDay: '12:30 PM · Lunch Outside',
-        placeId: 'triple-t-burger',
-        activityNote: 'Juicy burger & dessert at TRIPLE T Xinyi (or Seoraksan Korean Cuisine).',
+        placeId: 'seoraksan-korean',
+        activityNote: 'Korean cuisine lunch in Xinyi at Seoraksan Korean Cuisine.',
       },
       {
         timeOfDay: '02:30 PM · Retro Coffee',

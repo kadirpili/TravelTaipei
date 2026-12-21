@@ -1138,13 +1138,6 @@ export const PLACE_TRANSLATIONS_RU: Record<string, PlaceTranslationRu> = {
     mrtStationRu: 'Метро Sun Yat-Sen Memorial Hall (Выход 3)',
     tagsRu: ['Пышная сырная пицца', 'Легендарная жареная курица'],
   },
-  'triple-t-burger': {
-    nameRu: 'Бургерная и десерты TRIPLE T Burger / Dessert',
-    overviewRu:
-      'Уютное кафе в районе Синьи с сочными смэш-бургерами из говядины, молочными коктейлями и десертами.',
-    mrtStationRu: 'Метро Sun Yat-Sen Memorial Hall / City Hall',
-    tagsRu: ['Сочные бургеры', 'Десерты', 'Синьи'],
-  },
 
   // 12. BRUNCH, VEGAN, EUROPEAN & BUFFETS
   'baganhood-vegan': {
@@ -1845,7 +1838,7 @@ export const ITINERARIES_RU: CuratedItinerary[] = [
   {
     id: 'trip-day-11-jan-01',
     title: 'Пт 1 янв (Новый год): Поздний бранч и ловля креветок',
-    subtitle: 'Завтрак дома, ретро-кофейня Museum 50, бургеры TRIPLE T, крытая ловля креветок и изакая.',
+    subtitle: 'Завтрак дома, ретро-кофейня Museum 50, обед в Seoraksan, крытая ловля креветок и изакая.',
     duration: '1 янв (День 11)',
     bestFor: 'Восстановление и местный колорит',
     themeColor: '#047857',
@@ -1857,8 +1850,8 @@ export const ITINERARIES_RU: CuratedItinerary[] = [
       },
       {
         timeOfDay: '12:30 · Обед вне дома',
-        placeId: 'triple-t-burger',
-        activityNote: 'Сочные бургеры и десерт в TRIPLE T Xinyi (или корейский Seoraksan).',
+        placeId: 'seoraksan-korean',
+        activityNote: 'Корейская кухня на обед в Синьи — Seoraksan Korean Cuisine.',
       },
       {
         timeOfDay: '14:30 · Ретро-кофе',

@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "syncedAt": "2026-11-29T09:16:25.071Z",
-  "placesCount": 125,
+  "syncedAt": "2026-12-21T03:33:40.623Z",
+  "placesCount": 124,
   "savedIds": [
     "taipei-101",
     "din-tai-fung-101",
@@ -1972,26 +1972,6 @@
         "Thick Pan Pizza",
         "Legendary Fried Chicken",
         "SYS Memorial Hall"
-      ]
-    },
-    {
-      "id": "triple-t-burger",
-      "name": "TRIPLE T Burger / Dessert",
-      "chineseName": "TRIPLE T 漢堡甜點",
-      "macroCategory": "dining",
-      "subCategory": "Mexican, Burgers & Pizza",
-      "district": "Xinyi",
-      "city": "Taipei",
-      "lat": 25.0392,
-      "lng": 121.5618,
-      "overview": "Casual Xinyi eatery smashing juicy gourmet beef burgers alongside indulgent milkshakes and house-made sweet desserts.",
-      "googleMapsUrl": "https://maps.google.com/?q=TRIPLE+T+burger+dessert+Taipei",
-      "mrtStation": "Sun Yat-Sen Memorial Hall / City Hall",
-      "priceTier": "$$",
-      "tags": [
-        "Smash Burgers",
-        "Desserts",
-        "Xinyi"
       ]
     },
     {
