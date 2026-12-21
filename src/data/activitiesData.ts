@@ -159,7 +159,7 @@ export const TAIWAN_ACTIVITIES: TaiwanActivityItem[] = [
     isSignature: true,
     titleEn: 'Traditional Taiwanese Gongfu Tea Ceremony & Historic Tea House Tasting',
     titleRu: 'Традиционная тайваньская чайная церемония Гунфу-Ча в деревянном чайном доме',
-    titleZh: '台灣工夫茶品茗體驗 (隱山茶房・紫藤盧・開門茶堂)',
+    titleZh: '台灣工夫茶品茗體驗 (三徑就荒・紫藤盧・開門茶堂)',
     subtitleEn: 'Brew High-Mountain Alishan Oolong & Oriental Beauty in miniature clay teapots with artisan tea snacks',
     subtitleRu: 'Заваривание высокогорного улуна Алишань и «Восточной красавицы» в глиняных чайниках с чайными сладостями',
     durationEn: '1.5 – 2.5 hours',
@@ -170,7 +170,7 @@ export const TAIWAN_ACTIVITIES: TaiwanActivityItem[] = [
     priceRangeRu: 'NT$350–650 (~$11–$20) на человека',
     venueEn: 'Hermit’s Hut (Xinyi — 6 min from your stay), Kai Men Cha Dang (Songshan) & Wistaria Tea House',
     venueRu: 'Чайные дома Hermit’s Hut (Синьи — 6 мин от вашего дома), Kai Men Cha Dang и Wistaria Tea House',
-    venueZh: '隱山茶房 (信義區) / 開門茶堂 (民生社區) / 紫藤盧',
+    venueZh: '三徑就荒 (信義區) / 開門茶堂 (民生社區) / 紫藤盧',
     descriptionEn:
       'Taiwan produces the world’s most prized high-mountain oolong teas (高山烏龍茶). Sitting in a tranquil wooden tea house with a personal hot-water kettle at your table is the ultimate slow-paced Taipei ritual. A tea master brings a wooden tray with a miniature Yixing clay teapot, a tall cylindrical "aroma cup" (聞香杯), and a low tasting cup, teaching you how to wake the rolled tea leaves and steep 5 to 6 evolving infusions of floral Alishan Oolong, honey-scented Oriental Beauty (東方美人), or roasted Dong Ding Oolong.',
     descriptionRu:
@@ -186,9 +186,9 @@ export const TAIWAN_ACTIVITIES: TaiwanActivityItem[] = [
       'К чаю подают тающие во рту пирожные из маша, тайваньские орешки и вяленое манго',
     ],
     proTipEn:
-      'Hermit’s Hut (隱山茶房) is only a 6-minute walk from your Xinyi stay near Brownies — or visit Kai Men Cha Dang (開門茶堂) in leafy Minsheng Community for contemporary tea & taro/red-bean madeleines!',
+      'Hermit’s Hut (三徑就荒) is only a 6-minute walk from your Xinyi stay near Brownies (open Mon–Fri 13:00–20:00, Sat–Sun 11:00–20:00) — or visit Kai Men Cha Dang (開門茶堂) in leafy Minsheng Community for contemporary tea & taro/red-bean madeleines!',
     proTipRu:
-      'Уютный чайный дом Hermit’s Hut (隱山茶房) находится всего в 6 минутах пешком от вашего дома у Brownies в Синьи, а в Kai Men Cha Dang подают потрясающие сеты улунов с авторскими десертами!',
+      'Уютный чайный дом Hermit’s Hut (三徑就荒) находится всего в 6 минутах пешком от вашего дома у Brownies в Синьи (будни 13:00–20:00, выходные 11:00–20:00), а в Kai Men Cha Dang подают потрясающие сеты улунов с авторскими десертами!',
     placeIds: ['hermits-hut', 'kai-men-cha-dang', 'wistaria-tea-house', 'bremen-tea-house'],
     googleMapsUrl: 'https://maps.google.com/?q=Hermits+Hut+Tea+House+Xinyi+Taipei',
     bookingOrOfficialUrl: 'https://maps.google.com/?q=Kai+Men+Cha+Dang+Taipei',
