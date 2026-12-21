@@ -433,13 +433,11 @@ export const InteractiveMap: React.FC<InteractiveMapProps> = ({
     ? getLocalizedPlaceText(selectedPlace, lang)
     : null;
 
-  // Google Maps Embed URL for the selected place (or Taipei 101 by default)
+  // Google Maps Embed URL pinned to exact GPS coordinates (or Taipei 101 by default)
   const googleEmbedQuery = selectedPlace
-    ? encodeURIComponent(
-        `${selectedPlace.chineseName} ${selectedPlace.name} Taipei`
-      )
-    : encodeURIComponent('Taipei 101 Taipei');
-  const googleEmbedUrl = `https://maps.google.com/maps?q=${googleEmbedQuery}&t=&z=15&ie=UTF8&iwloc=&output=embed`;
+    ? `${selectedPlace.lat},${selectedPlace.lng}`
+    : '25.0339,121.5645';
+  const googleEmbedUrl = `https://maps.google.com/maps?q=${googleEmbedQuery}&t=&z=16&ie=UTF8&iwloc=&output=embed`;
 
   return (
     <div
@@ -611,7 +609,7 @@ export const InteractiveMap: React.FC<InteractiveMapProps> = ({
               </a>
 
               <a
-                href={selectedPlace.googleMapsUrl}
+                href={`https://maps.google.com/?q=${selectedPlace.lat},${selectedPlace.lng}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 title="Google Maps"

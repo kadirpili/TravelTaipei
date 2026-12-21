@@ -85,8 +85,7 @@ export function buildGoogleMapsDirectionsUrl(
   place: Pick<PlaceItem, 'name' | 'chineseName' | 'lat' | 'lng'> & Partial<Pick<PlaceItem, 'city'>>
 ): string {
   const origin = `${base.lat},${base.lng}`;
-  const citySuffix = place.city === 'Taichung' ? 'Taichung' : 'Taipei';
-  const destination = encodeURIComponent(`${place.name} ${place.chineseName} ${citySuffix}`);
+  const destination = `${place.lat},${place.lng}`;
   return `https://www.google.com/maps/dir/?api=1&origin=${origin}&destination=${destination}&travelmode=transit`;
 }
 
