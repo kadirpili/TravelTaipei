@@ -575,10 +575,10 @@ export default function App() {
     personalHubsOnly;
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F8F7F4] text-slate-900 pb-16 lg:pb-0">
-      {/* Top Bar Contract: 1-row, 3-zone header (h-12 on mobile, h-16 on desktop) */}
-      <header className="sticky top-0 z-30 h-12 lg:h-16 bg-white/95 backdrop-blur-md border-b border-slate-200 px-4 lg:px-8 flex items-center justify-between gap-4 lg:gap-8">
-        {/* Zone 1: Single text element Brand Wordmark */}
+    <div className="min-h-screen flex flex-col bg-[#FAFAF9] text-slate-900 pb-16 lg:pb-0">
+      {/* Minimalist Top Bar: 1-row, 3-zone header */}
+      <header className="sticky top-0 z-30 h-13 lg:h-16 bg-white/90 backdrop-blur-lg border-b border-stone-200/80 px-4 lg:px-8 flex items-center justify-between gap-4 lg:gap-6">
+        {/* Zone 1: Brand Wordmark */}
         <a
           href="#explore"
           onClick={(e) => {
@@ -586,126 +586,47 @@ export default function App() {
             handleTabChange('all');
             handleResetFilters();
           }}
-          className="font-display text-lg lg:text-xl font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0"
+          className="font-display text-lg lg:text-xl font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 flex items-center gap-2"
         >
+          <span className="inline-block w-2 h-2 rounded-full bg-amber-600" aria-hidden="true" />
           {t.brandTitle}
         </a>
 
-        {/* Zone 2: Concise single-line navigation links */}
+        {/* Zone 2: Calm, unified navigation links */}
         <nav
           aria-label="Primary Navigation"
-          className="hidden md:flex items-center gap-3 xl:gap-5 text-xs xl:text-sm font-medium text-slate-600 overflow-x-auto no-scrollbar min-w-0"
+          className="hidden md:flex items-center gap-1 lg:gap-1.5 text-[13px] font-medium text-stone-500 overflow-x-auto no-scrollbar min-w-0"
         >
-          <button
-            type="button"
-            onClick={() => handleTabChange('all')}
-            className={`py-1 transition-colors whitespace-nowrap shrink-0 border-b-2 ${
-              activeTab === 'all' && !savedOnly
-                ? 'border-amber-700 text-slate-900 font-semibold'
-                : 'border-transparent hover:text-slate-900'
-            }`}
-          >
-            {t.navAll}
-          </button>
-          <button
-            type="button"
-            onClick={() => handleTabChange('events')}
-            className={`py-1 transition-colors whitespace-nowrap shrink-0 border-b-2 ${
-              activeTab === 'events'
-                ? 'border-amber-700 text-amber-800 font-bold'
-                : 'border-transparent text-amber-900 hover:text-slate-900 font-semibold'
-            }`}
-          >
-            {t.navEvents}
-          </button>
-          <button
-            type="button"
-            onClick={() => handleTabChange('activities')}
-            className={`py-1 transition-colors whitespace-nowrap shrink-0 border-b-2 ${
-              activeTab === 'activities'
-                ? 'border-teal-700 text-teal-800 font-bold'
-                : 'border-transparent text-teal-900 hover:text-slate-900 font-semibold'
-            }`}
-          >
-            {t.navActivities}
-          </button>
-          <button
-            type="button"
-            onClick={() => handleTabChange('snacks')}
-            className={`py-1 transition-colors whitespace-nowrap shrink-0 border-b-2 ${
-              activeTab === 'snacks'
-                ? 'border-amber-700 text-slate-900 font-semibold'
-                : 'border-transparent hover:text-slate-900'
-            }`}
-          >
-            {t.navSnacks}
-          </button>
-          <button
-            type="button"
-            onClick={() => handleTabChange('sights')}
-            className={`py-1 transition-colors whitespace-nowrap shrink-0 border-b-2 ${
-              activeTab === 'sights'
-                ? 'border-amber-700 text-slate-900 font-semibold'
-                : 'border-transparent hover:text-slate-900'
-            }`}
-          >
-            {t.navSights}
-          </button>
-          <button
-            type="button"
-            onClick={() => handleTabChange('dining')}
-            className={`py-1 transition-colors whitespace-nowrap shrink-0 border-b-2 ${
-              activeTab === 'dining'
-                ? 'border-amber-700 text-slate-900 font-semibold'
-                : 'border-transparent hover:text-slate-900'
-            }`}
-          >
-            {t.navDining}
-          </button>
-          <button
-            type="button"
-            onClick={() => handleTabChange('tea_nightlife')}
-            className={`py-1 transition-colors whitespace-nowrap shrink-0 border-b-2 ${
-              activeTab === 'tea_nightlife'
-                ? 'border-amber-700 text-slate-900 font-semibold'
-                : 'border-transparent hover:text-slate-900'
-            }`}
-          >
-            {t.navTeaBars}
-          </button>
-          <button
-            type="button"
-            onClick={() => handleTabChange('tours')}
-            className={`py-1 transition-colors whitespace-nowrap shrink-0 border-b-2 ${
-              activeTab === 'tours'
-                ? 'border-amber-700 text-slate-900 font-semibold'
-                : 'border-transparent hover:text-slate-900'
-            }`}
-          >
-            {t.navTours}
-          </button>
-          <button
-            type="button"
-            onClick={() => handleTabChange('itineraries')}
-            className={`py-1 transition-colors whitespace-nowrap shrink-0 border-b-2 ${
-              activeTab === 'itineraries'
-                ? 'border-amber-700 text-slate-900 font-semibold'
-                : 'border-transparent hover:text-slate-900'
-            }`}
-          >
-            {t.navItineraries}
-          </button>
-          <button
-            type="button"
-            onClick={() => handleTabChange('flights')}
-            className={`py-1 transition-colors whitespace-nowrap shrink-0 border-b-2 ${
-              activeTab === 'flights'
-                ? 'border-sky-700 text-sky-900 font-bold'
-                : 'border-transparent text-sky-900 hover:text-slate-900 font-semibold'
-            }`}
-          >
-            {t.navFlights}
-          </button>
+          {(
+            [
+              { id: 'all', label: t.navAll },
+              { id: 'itineraries', label: t.navItineraries },
+              { id: 'flights', label: t.navFlights },
+              { id: 'events', label: t.navEvents },
+              { id: 'activities', label: t.navActivities },
+              { id: 'dining', label: t.navDining },
+              { id: 'sights', label: t.navSights },
+              { id: 'tea_nightlife', label: t.navTeaBars },
+              { id: 'snacks', label: t.navSnacks },
+              { id: 'tours', label: t.navTours },
+            ] as Array<{ id: ActiveTab; label: string }>
+          ).map((item) => {
+            const isActive = activeTab === item.id && !(item.id === 'all' && savedOnly);
+            return (
+              <button
+                key={item.id}
+                type="button"
+                onClick={() => handleTabChange(item.id)}
+                className={`px-3 py-1.5 rounded-full transition-all whitespace-nowrap shrink-0 ${
+                  isActive
+                    ? 'bg-slate-900 text-white font-semibold shadow-2xs'
+                    : 'hover:bg-stone-100 hover:text-slate-900'
+                }`}
+              >
+                {item.label}
+              </button>
+            );
+          })}
         </nav>
 
         {/* Zone 3: Language Switcher + Primary Saved Action Button */}
@@ -770,23 +691,24 @@ export default function App() {
       </header>
 
       {/* Mobile Horizontal Thumb-Scrollable Tab Bar (Visible on phones < md so all 9 tabs are 1 tap away) */}
+      {/* Mobile Pill Nav */}
       <div
-        className="md:hidden sticky top-12 z-20 bg-white/95 backdrop-blur-md border-b border-slate-200 px-2.5 py-1.5 flex items-center gap-1.5 overflow-x-auto no-scrollbar"
+        className="md:hidden sticky top-13 z-20 bg-white/95 backdrop-blur-md border-b border-stone-200/80 px-3 py-2 flex items-center gap-1.5 overflow-x-auto no-scrollbar"
         role="tablist"
         aria-label={lang === 'ru' ? 'Разделы путеводителя' : 'Guide Sections'}
       >
         {(
           [
             { id: 'all', label: t.navAll },
+            { id: 'itineraries', label: t.navItineraries },
+            { id: 'flights', label: t.navFlights },
             { id: 'events', label: t.navEvents },
             { id: 'activities', label: t.navActivities },
-            { id: 'snacks', label: t.navSnacks },
             { id: 'dining', label: t.navDining },
             { id: 'sights', label: t.navSights },
             { id: 'tea_nightlife', label: t.navTeaBars },
+            { id: 'snacks', label: t.navSnacks },
             { id: 'tours', label: t.navTours },
-            { id: 'itineraries', label: t.navItineraries },
-            { id: 'flights', label: t.navFlights },
           ] as Array<{ id: ActiveTab; label: string }>
         ).map((tab) => {
           const isCurrent = activeTab === tab.id && !(tab.id === 'all' && savedOnly);
@@ -810,11 +732,76 @@ export default function App() {
       </div>
 
       {/* Main Responsive Split Workspace */}
-      <main className="flex-1 max-w-[1600px] w-full mx-auto px-2 sm:px-6 lg:px-8 pt-1.5 sm:pt-3 pb-20 lg:pb-6">
-        {/* Mobile-First Ultra-Compact Toolbar */}
+      <main className="flex-1 max-w-[1600px] w-full mx-auto px-3 sm:px-6 lg:px-8 pt-3 sm:pt-4 pb-20 lg:pb-8">
+        {/* Minimalist Editorial Trip Orientation Hero (shown on Explore home) */}
+        {activeTab === 'all' && !searchQuery && !savedOnly && !personalHubsOnly && (
+          <section
+            aria-label={lang === 'ru' ? 'Сводка поездки' : 'Trip Overview'}
+            className="relative overflow-hidden rounded-3xl border border-stone-200/80 mb-3 sm:mb-4 min-h-[156px] sm:min-h-[192px] flex items-end bg-slate-900 shadow-[0_10px_30px_-15px_rgba(15,23,42,0.35)]"
+          >
+            <img
+              src={`${(import.meta as { env?: { BASE_URL?: string } }).env?.BASE_URL || '/'}images/hero-taipei.jpg`}
+              alt="Taipei 101 skyline at twilight"
+              className="absolute inset-0 w-full h-full object-cover object-center"
+            />
+            <div
+              className="absolute inset-0 bg-gradient-to-r from-slate-950/88 via-slate-950/60 to-slate-950/20"
+              aria-hidden="true"
+            />
+            <div className="relative z-10 w-full p-4 sm:p-6 flex flex-col md:flex-row md:items-end justify-between gap-3">
+              <div className="space-y-1 max-w-xl">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-amber-300/95">
+                  {lang === 'ru'
+                    ? '22 дек 2026 — 5 янв 2027 · Синьи, Yixian Rd'
+                    : '22 Dec 2026 — 5 Jan 2027 · Xinyi, Yixian Rd'}
+                </p>
+                <h1 className="font-display text-2xl sm:text-3xl font-bold text-white leading-tight">
+                  {lang === 'ru' ? 'Ваш спокойный гид по Тайбэю' : 'Taipei, calmly organized'}
+                </h1>
+                <p className="text-xs sm:text-sm text-stone-200/90 leading-relaxed">
+                  {lang === 'ru'
+                    ? 'План на 2 недели от дома, подтверждённые рейсы Air China, карта и лучшие места без очередей.'
+                    : '14-day plan from home, Air China flights, interactive map, and weekday-smart local picks.'}
+                </p>
+              </div>
+              <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+                <button
+                  type="button"
+                  onClick={() => handleTabChange('itineraries')}
+                  className="px-3.5 py-2 rounded-full bg-white text-slate-900 text-xs font-semibold hover:bg-stone-100 transition-colors shadow-xs whitespace-nowrap"
+                >
+                  {lang === 'ru' ? 'План на 14 дней' : '14-Day Plan'}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleTabChange('flights')}
+                  className="px-3.5 py-2 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-white text-xs font-semibold hover:bg-white/25 transition-colors whitespace-nowrap"
+                >
+                  {lang === 'ru' ? 'Рейсы · NKGH0S' : 'Flights · NKGH0S'}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleTabChange('events')}
+                  className="px-3.5 py-2 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-white text-xs font-semibold hover:bg-white/25 transition-colors whitespace-nowrap"
+                >
+                  {lang === 'ru' ? 'События' : 'Events'}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleTabChange('activities')}
+                  className="px-3.5 py-2 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-white text-xs font-semibold hover:bg-white/25 transition-colors whitespace-nowrap"
+                >
+                  {lang === 'ru' ? 'Активности' : 'Activities'}
+                </button>
+              </div>
+            </div>
+          </section>
+        )}
+
+        {/* Minimalist Search & Filter Toolbar */}
         <section
           aria-label="Search, Quick Filters, and Language Controls"
-          className="bg-white border border-slate-200/90 rounded-2xl px-2.5 py-2 shadow-xs mb-2"
+          className="bg-white border border-stone-200/80 rounded-2xl px-3 py-2.5 shadow-[0_1px_2px_rgba(15,23,42,0.03)] mb-3"
         >
           <div className="flex flex-wrap lg:flex-nowrap items-center gap-1.5 sm:gap-2">
             {/* Row 1 on mobile: Compact Search Input + Split/List/Map Switcher + Mobile Filter Toggle */}

@@ -53,14 +53,14 @@ export const PlaceCard: React.FC<PlaceCardProps> = ({
         }
       }}
       aria-label={`${loc.displayName} (${place.chineseName})`}
-      className={`group rounded-2xl bg-white border transition-all duration-150 p-2.5 sm:p-3 flex items-center gap-2.5 sm:gap-3 cursor-pointer select-none active:scale-[0.99] ${
+      className={`group rounded-2xl bg-white border transition-all duration-200 p-3 flex items-center gap-3.5 cursor-pointer select-none active:scale-[0.99] ${
         isSelected
-          ? 'border-amber-600 ring-2 ring-amber-500/20 bg-amber-50/25 shadow-sm'
-          : 'border-slate-200/90 hover:border-amber-500/60 hover:bg-slate-50/60 shadow-2xs'
+          ? 'border-slate-900 ring-1 ring-slate-900/15 bg-stone-50/70 shadow-sm'
+          : 'border-stone-200/80 hover:border-stone-300 hover:shadow-[0_6px_20px_-10px_rgba(15,23,42,0.14)]'
       }`}
     >
-      {/* Left Compact Thumbnail Photo (68px on mobile, 84px on desktop) */}
-      <div className="relative w-[68px] h-[68px] sm:w-[84px] sm:h-[84px] rounded-xl overflow-hidden shrink-0 bg-slate-100 border border-slate-200/70">
+      {/* Left Compact Thumbnail Photo */}
+      <div className="relative w-[68px] h-[68px] sm:w-[78px] sm:h-[78px] rounded-xl overflow-hidden shrink-0 bg-stone-100">
         <img
           src={imageUrl}
           alt={loc.displayName}
@@ -71,61 +71,52 @@ export const PlaceCard: React.FC<PlaceCardProps> = ({
 
         {/* Rank or Stop Badge on Thumbnail */}
         {sortBy === 'nearest' && place.distanceRank !== undefined ? (
-          <span className="absolute top-1 left-1 px-1.5 py-0.5 rounded bg-emerald-900/90 text-amber-300 font-mono-num text-[10px] font-extrabold shadow-xs">
+          <span className="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded-md bg-slate-900/85 backdrop-blur-xs text-white font-mono-num text-[10px] font-bold">
             #{place.distanceRank}
           </span>
         ) : stopIndex !== undefined ? (
-          <span className="absolute top-1 left-1 px-1.5 py-0.5 rounded bg-amber-700 text-white font-mono-num text-[10px] font-extrabold shadow-xs">
-            0{stopIndex}
+          <span className="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded-md bg-slate-900/85 backdrop-blur-xs text-white font-mono-num text-[10px] font-bold">
+            {String(stopIndex).padStart(2, '0')}
           </span>
         ) : null}
 
-        {/* Price Tier Pill on Bottom-Left of Thumbnail */}
+        {/* Minimal Price Tier Pill */}
         {place.priceTier && (
-          <span className="absolute bottom-1 left-1 px-1.5 py-0.2 rounded bg-slate-950/80 text-white font-mono-num text-[9px] sm:text-[10px] font-bold">
+          <span className="absolute bottom-1.5 left-1.5 px-1.5 py-0.5 rounded-md bg-white/90 backdrop-blur-xs text-slate-900 font-mono-num text-[9px] font-bold shadow-xs">
             {place.priceTier === 'Free' ? t.freePrice : place.priceTier}
           </span>
         )}
       </div>
 
-      {/* Center Mobile-Optimized Info Column */}
-      <div className="flex-1 min-w-0 space-y-0.5">
-        {/* Line 1: Subcategory · District + Distance Badge */}
-        <div className="flex items-center justify-between gap-1.5 text-[11px] text-slate-500">
-          <span className="font-semibold text-amber-800 truncate">
-            {loc.subCategoryLabel} · {loc.districtLabel}
-          </span>
+      {/* Center Minimal Info Column */}
+      <div className="flex-1 min-w-0 space-y-1">
+        {/* Line 1: Title + Distance */}
+        <div className="flex items-start justify-between gap-2">
+          <h3 className="text-[14px] sm:text-[15px] font-semibold text-slate-900 group-hover:text-amber-800 transition-colors leading-snug line-clamp-2 sm:line-clamp-1">
+            {loc.displayName}
+          </h3>
           <span
-            className={`font-mono-num font-bold shrink-0 px-1.5 py-0.2 rounded text-[11px] ${
-              sortBy === 'nearest'
-                ? 'bg-emerald-50 text-emerald-800 border border-emerald-200/80'
-                : 'text-slate-700 bg-slate-100'
+            className={`font-mono-num text-[11px] font-medium shrink-0 pt-0.5 ${
+              sortBy === 'nearest' ? 'text-emerald-700 font-semibold' : 'text-slate-400'
             }`}
           >
             {place.distanceKm} {lang === 'ru' ? 'км' : 'km'}
           </span>
         </div>
 
-        {/* Line 2: Full Readable Title (up to 2 lines on mobile) */}
-        <h3 className="text-[13px] sm:text-base font-bold text-slate-900 group-hover:text-amber-800 transition-colors leading-snug line-clamp-2 sm:line-clamp-1">
-          {loc.displayName}
-        </h3>
-
-        {/* Line 3: Chinese Name + MRT + Travel Time */}
-        <div className="flex items-center gap-1.5 text-[11px] text-slate-500 truncate">
-          <span className="font-semibold text-slate-700 shrink-0">
-            {place.chineseName}
-          </span>
-          <span aria-hidden="true">·</span>
-          <span className="truncate">
-            🚇 {loc.mrtStation} · {place.travelEstimate}
-          </span>
+        {/* Line 2: Category · District · Travel Estimate */}
+        <div className="flex items-center gap-1.5 text-[12px] text-slate-500 truncate">
+          <span className="text-stone-600 truncate">{loc.districtLabel}</span>
+          <span aria-hidden="true" className="text-stone-300">·</span>
+          <span className="truncate">{loc.subCategoryLabel}</span>
         </div>
 
-        {/* Line 4: 1-line summary on tablet/desktop, or concise tags on mobile */}
-        <p className="text-[11px] sm:text-xs text-slate-500 line-clamp-1 leading-relaxed">
-          {loc.overview}
-        </p>
+        {/* Line 3: Chinese Name + Travel Estimate */}
+        <div className="flex items-center gap-1.5 text-[11px] text-slate-400 truncate">
+          <span className="text-slate-500 shrink-0">{place.chineseName}</span>
+          <span aria-hidden="true" className="text-stone-300">·</span>
+          <span className="truncate">{place.travelEstimate}</span>
+        </div>
       </div>
 
       {/* Right Compact Save & Chevron */}
