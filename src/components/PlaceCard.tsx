@@ -2,7 +2,7 @@ import React from 'react';
 import { getLocalizedPlaceText, Language, UI_STRINGS } from '../data/translationsRu';
 import { getPlaceImageUrl } from '../utils/placeImages';
 import { EnrichedPlaceItem, SortMode } from '../utils/placesLogic';
-import { Bookmark } from 'lucide-react';
+import { Bookmark, Info } from 'lucide-react';
 
 interface PlaceCardProps {
   place: EnrichedPlaceItem;
@@ -35,7 +35,6 @@ export const PlaceCard: React.FC<PlaceCardProps> = ({
 
   const handleRowClick = () => {
     onSelectOnMap(place);
-    onOpenDetails(place);
   };
 
   return (
@@ -97,23 +96,44 @@ export const PlaceCard: React.FC<PlaceCardProps> = ({
         </p>
       </div>
 
-      {/* Single subtle save button */}
-      <button
-        type="button"
-        onClick={(e) => {
-          e.stopPropagation();
-          onToggleSave(place.id);
-        }}
-        title={isSaved ? t.savedBtn : t.saveBtn}
-        aria-label={isSaved ? t.savedBtn : t.saveBtn}
-        className={`mr-1 p-2 rounded-full transition-colors shrink-0 ${
-          isSaved
-            ? 'text-amber-600 bg-amber-50'
-            : 'text-stone-300 hover:text-stone-600 hover:bg-stone-100'
-        }`}
-      >
-        <Bookmark className={`w-4 h-4 ${isSaved ? 'fill-current' : ''}`} />
-      </button>
+      {/* Action buttons: More Info + Save */}
+      <div className="flex items-center gap-1 mr-1 shrink-0">
+        <button
+          type="button"
+          onClick={(e) => {
+            e.stopPropagation();
+            onSelectOnMap(place);
+            onOpenDetails(place);
+          }}
+          title={lang === 'ru' ? 'Подробнее' : 'More info'}
+          aria-label={lang === 'ru' ? 'Подробнее' : 'More info'}
+          className={`px-2.5 py-1.5 rounded-full text-xs font-semibold inline-flex items-center gap-1 transition-colors border ${
+            isSelected
+              ? 'bg-slate-900 text-white border-slate-900 hover:bg-slate-800'
+              : 'bg-stone-50 text-slate-700 border-stone-200 hover:bg-slate-900 hover:text-white hover:border-slate-900'
+          }`}
+        >
+          <Info className="w-3.5 h-3.5 shrink-0" />
+          <span className="hidden sm:inline">{lang === 'ru' ? 'Инфо' : 'Info'}</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={(e) => {
+            e.stopPropagation();
+            onToggleSave(place.id);
+          }}
+          title={isSaved ? t.savedBtn : t.saveBtn}
+          aria-label={isSaved ? t.savedBtn : t.saveBtn}
+          className={`p-2 rounded-full transition-colors shrink-0 ${
+            isSaved
+              ? 'text-amber-600 bg-amber-50'
+              : 'text-stone-300 hover:text-stone-600 hover:bg-stone-100'
+          }`}
+        >
+          <Bookmark className={`w-4 h-4 ${isSaved ? 'fill-current' : ''}`} />
+        </button>
+      </div>
     </article>
   );
 };
