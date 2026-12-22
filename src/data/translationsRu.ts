@@ -2130,14 +2130,14 @@ export const UNVERIFIED_NOTES_RU: UnverifiedNote[] = [
     status: 'Небольшой киоск или старое название',
     suggestion:
       'Стационарного ресторана с названием «Lao Mo Mexican» на картах нет — вероятно, это фудтрак. За лучшими проверенными тако в Тайбэе отправляйтесь в Pàng Taqueria (Даань) или Macho Tacos (Яньцзи).',
-    searchQueryUrl: 'https://maps.google.com/?q=Pang+Taqueria+Taipei',
+    searchQueryUrl: 'https://maps.google.com/?q=25.0405,121.5528',
   },
   {
     name: 'Yusuan / Bagua Restaurant (район горы Янминшань)',
     status: 'Панорамный ресторан на горе Янминшань',
     suggestion:
       '«Yusuan / Bagua» у Янминшаня, скорее всего, относится к видовым ресторанам на склоне за Университетом культуры — таким как The Top (屋頂上), Bagua Night View или Grass Mountain Chateau (草山行館).',
-    searchQueryUrl: 'https://maps.google.com/?q=陽明山景觀餐廳',
+    searchQueryUrl: 'https://maps.google.com/?q=25.1558,121.5608',
   },
 ];
 

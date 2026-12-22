@@ -148,7 +148,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'Зимой ветер в Тайбэе дует с северо-востока. Вставайте к СЕВЕРУ или ВОСТОКУ от Тайбэй 101 (у Мемориала Сунь Ятсена или парка Суншань), чтобы дым от салюта уносило в противоположную сторону!',
     placeIds: ['taipei-101', 'sun-yat-sen-memorial', 'elephant-mountain', 'my-stay-xinyi-brownies'],
-    googleMapsUrl: 'https://maps.google.com/?q=Taipei+101+Xinyi+Taipei',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0339,121.5645',
     officialUrl: 'https://www.taipei-101.com.tw/',
   },
   {
@@ -189,7 +189,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'Днём 31 декабря (с 13:00 до 17:00) на площади проходят открытые саундчеки звёзд почти без толпы — отличная возможность посмотреть репетицию вблизи!',
     placeIds: ['xinyi-district', 'taipei-101', 'sun-yat-sen-memorial'],
-    googleMapsUrl: 'https://maps.google.com/?q=Taipei+City+Hall+Plaza',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0375,121.5644',
     officialUrl: 'https://www.newyear.taipei/',
   },
   {
@@ -230,7 +230,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'Площадь у Taipei Dome и соседнего парка Суншань — одна из лучших точек для вечерней прогулки и наблюдения за подсветкой Тайбэй 101.',
     placeIds: ['sun-yat-sen-memorial', 'songshan-cultural-park', 'my-stay-xinyi-brownies'],
-    googleMapsUrl: 'https://maps.google.com/?q=Taipei+Dome',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0419,121.5597',
     officialUrl: 'https://www.farglorydome.com.tw/',
   },
   {
@@ -271,7 +271,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'После концерта или катания на коньках в Taipei Arena проедьте всего 2 станции по зелёной ветке метро (до G19 Songshan) на ночной рынок Жаохэ!',
     placeIds: ['raohe-night-market', 'haidilao-qingcheng', 'dubu-house-songshan'],
-    googleMapsUrl: 'https://maps.google.com/?q=Taipei+Arena',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0513,121.5499',
     officialUrl: 'https://www.arena.taipei/',
   },
   {
@@ -312,7 +312,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'Садитесь на скоростной поезд HSR на Taipei Main Station или в Баньцяо до станции Taoyuan (всего 19 минут в пути) + 1 остановка на метро до стадиона (A19).',
     placeIds: ['google-tpkd-office', 'haidilao-q-square'],
-    googleMapsUrl: 'https://maps.google.com/?q=Rakuten+Taoyuan+Baseball+Stadium',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0005,121.2007',
     officialUrl: 'https://www.tycg.gov.tw/',
   },
   {
@@ -353,7 +353,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'Обязательно сходите сюда в первые дни (с 22 по 27 декабря) прямо после работы в офисе TPKD — выход со станции метро Banqiao (BL07, выход 2 или 3A) ведёт прямо в центр светового шоу.',
     placeIds: ['google-tpkd-office', 'chamonix-banqiao', 'oh-my-yakiyan-banqiao', 'nextdoor-brunch-banqiao'],
-    googleMapsUrl: 'https://maps.google.com/?q=New+Taipei+City+Plaza+Banqiao',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0124,121.4657',
     officialUrl: 'https://christmasland.ntpc.gov.tw/',
   },
   {
@@ -394,7 +394,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'Вечернюю прогулку по парку Чжуншань идеально совместить с походом пешком (12 минут на запад) до исторической улицы Дихуа и пирса Дадаочэн!',
     placeIds: ['dihua-street', 'dadaocheng-wharf', 'regent-brasserie'],
-    googleMapsUrl: 'https://maps.google.com/?q=Xinzhongshan+Linear+Park+Taipei',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0558,121.5206',
     officialUrl: 'https://www.travel.taipei/',
   },
   {
@@ -435,7 +435,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'Так как вы живёте рядом с Brownies в Синьи, приходите в Bellavita и на бульвар Сянти в будний вечер после 20:30 — очередей для фото почти не будет!',
     placeIds: ['xinyi-district', 'taipei-101', 'my-stay-xinyi-brownies', 'haidilao-breeze-nanshan'],
-    googleMapsUrl: 'https://maps.google.com/?q=Bellavita+Taipei+Xinyi',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0394,121.5675',
     officialUrl: 'https://www.bellavita.com.tw/',
   },
   {
@@ -475,7 +475,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'Проведите день на аттракционах в Lihpao Land, а к 17:30 отправляйтесь в центр Тайчжуна смотреть световое шоу на каналах и пробовать мороженое в Miyahara перед обратным поездом HSR в Тайбэй!',
     placeIds: ['lihpao-land-taichung'],
-    googleMapsUrl: 'https://maps.google.com/?q=Liuchuan+Riverside+Walk+Taichung',
+    googleMapsUrl: 'https://maps.google.com/?q=24.1399,120.6754',
     officialUrl: 'https://travel.taichung.gov.tw/',
   },
   {
@@ -516,7 +516,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'Садитесь на скоростной поезд HSR на Taipei Main Station или в Баньцяо до станции HSR Taichung (48 минут), откуда прямо до парка ходит бесплатный шаттл Lihpao (или автобус №155).',
     placeIds: ['lihpao-land-taichung'],
-    googleMapsUrl: 'https://maps.google.com/?q=Lihpao+Land+Taichung',
+    googleMapsUrl: 'https://maps.google.com/?q=24.3212,120.6976',
     officialUrl: 'https://www.lihpaoresort.com/',
   },
   {
@@ -556,7 +556,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       '31 декабря от станции скоростных поездов HSR Taichung и станции метро Wenxin Yinghua до парка непрерывно курсируют бесплатные шаттлы.',
     placeIds: ['lihpao-land-taichung'],
-    googleMapsUrl: 'https://maps.google.com/?q=Taichung+Central+Park',
+    googleMapsUrl: 'https://maps.google.com/?q=24.1852,120.6540',
     officialUrl: 'https://travel.taichung.gov.tw/',
   },
   {
@@ -597,7 +597,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'Прямая красная ветка метро (R28 Tamsui) идёт до самой набережной: приезжайте к закату (17:15), смотрите салют в 20:26 и возвращайтесь по той же красной ветке прямо к Тайбэй 101 (R03)!',
     placeIds: ['tamsui'],
-    googleMapsUrl: 'https://maps.google.com/?q=Tamsui+Fishermans+Wharf',
+    googleMapsUrl: 'https://maps.google.com/?q=25.1828,121.4112',
     officialUrl: 'https://newtaipei.travel/',
   },
   {
@@ -638,7 +638,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'Идеальный план на 1 января или прохладный день — дойти сюда пешком от дома у Brownies можно всего за 8 минут!',
     placeIds: ['songshan-cultural-park', 'sun-yat-sen-memorial', 'my-stay-xinyi-brownies'],
-    googleMapsUrl: 'https://maps.google.com/?q=Songshan+Cultural+and+Creative+Park',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0439,121.5605',
     officialUrl: 'https://www.songshanculturalpark.org/',
   },
   {
@@ -679,7 +679,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'Если вместо огромной толпы на площади вы хотите встретить Новый год под живую инди-музыку с крафтовым напитком в творческой атмосфере — выбирайте фестиваль «Temperature Festival» 31 декабря в Huashan 1914!',
     placeIds: ['meet-fresh-syntrend', 'din-tai-fung-xinsheng', 'fuhang-soy-milk'],
-    googleMapsUrl: 'https://maps.google.com/?q=Huashan+1914+Creative+Park+Taipei',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0441,121.5293',
     officialUrl: 'https://www.huashan1914.com/',
   },
   {
@@ -719,7 +719,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'Приходите к 16:30, чтобы застать барочный дворец на закате, дождитесь включения огней в 17:30, а затем идите ужинать на соседний ночной рынок Гунгуань!',
     placeIds: ['gongguan', 'wistaria-tea-house'],
-    googleMapsUrl: 'https://maps.google.com/?q=Taipei+Water+Park+Gongguan',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0132,121.5292',
     officialUrl: 'https://waterpark.water.gov.taipei/',
   },
   {
@@ -760,7 +760,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'Начните прогулку по улице Дихуа около 15:00 (чай, сладости и фонари), а к 16:45 выходите через ворота №5 к реке, чтобы занять столик на крыше контейнера к закату!',
     placeIds: ['dadaocheng-wharf', 'dihua-street'],
-    googleMapsUrl: 'https://maps.google.com/?q=Dadaocheng+Wharf+Container+Market',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0566,121.5082',
     officialUrl: 'https://www.travel.taipei/',
   },
   {
@@ -801,7 +801,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'Доехать очень просто по красной ветке метро до станции R16 Shilin (выход 1, 5 минут пешком). Сеансы на каникулах лучше бронировать заранее на Klook или сайте музея!',
     placeIds: ['chiate-bakery-pineapple', 'kanpai-classic-shilin'],
-    googleMapsUrl: 'https://maps.google.com/?q=Kuo+Yuan+Ye+Museum+of+Cake+and+Pastry+Shilin+Taipei',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0910,121.5236',
     officialUrl: 'https://www.kuos.com/museum/',
   },
   {
@@ -842,7 +842,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'Эта мастерская есть как в парке Huashan 1914, так и на 2-м этаже центра Eslite Spectrum Songyan (всего в 8 минутах ходьбы от вашего дома в Синьи)!',
     placeIds: ['songshan-cultural-park', 'meet-fresh-syntrend', 'my-stay-xinyi-brownies'],
-    googleMapsUrl: 'https://maps.google.com/?q=Wooderful+Life+Huashan+1914+Taipei',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0441,121.5293',
     officialUrl: 'https://www.wooderfullife.com/',
   },
   {
@@ -883,7 +883,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'Важный совет по стеклодувному мастер-классу: готовое горячее стекло должно остывать в печи ночь, поэтому приходите сюда в первые дни поездки, а забрать свой шедевр сможете на следующий день (всего 8 минут пешком от дома)!',
     placeIds: ['songshan-cultural-park', 'my-stay-xinyi-brownies', 'brownies-xinyi'],
-    googleMapsUrl: 'https://maps.google.com/?q=Eslite+Spectrum+Songyan+Store+Taipei',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0440,121.5612',
     officialUrl: 'https://meet.eslite.com/',
   },
   {
@@ -924,7 +924,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'Записаться на мастер-класс Chun Shui Tang в Тайбэе проще всего через Klook, либо можно посетить их исторический флагман во время поездки в Тайчжун!',
     placeIds: ['chun-shui-tang-xinyi', 'my-stay-xinyi-brownies'],
-    googleMapsUrl: 'https://maps.google.com/?q=Chun+Shui+Tang+Shin+Kong+Mitsukoshi+A9+Xinyi+Taipei',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0359,121.5673',
     officialUrl: 'https://www.chunshuitang.com.tw/',
   },
   {
@@ -964,7 +964,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'Студии находятся прямо у станции метро Zhongshan и в ТЦ Q Square (Taipei Main Station) — идеально совместить с прогулкой по световому бульвару Zootopia!',
     placeIds: ['haidilao-q-square', 'dubu-house-breeze-station'],
-    googleMapsUrl: 'https://maps.google.com/?q=Q+Square+Taipei+Main+Station',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0493,121.5173',
     officialUrl: 'https://www.funsiamo.com/',
   },
   {
@@ -1004,7 +1004,7 @@ export const FESTIVE_EVENTS: FestiveEventItem[] = [
     proTipRu:
       'Так как обжиг сырой глины занимает около 2 недель, на Старой улице Инге можно выбрать мастер-класс по керамической мозаике или росписи глазурью (забираете сразу!), либо заказать международную доставку вашей обожжённой чашки с гончарного круга!',
     placeIds: ['google-tpkd-office', 'oh-my-yakiyan-banqiao'],
-    googleMapsUrl: 'https://maps.google.com/?q=Yingge+Ceramics+Museum+New+Taipei',
+    googleMapsUrl: 'https://maps.google.com/?q=24.9493,121.3519',
     officialUrl: 'https://www.ceramics.ntpc.gov.tw/',
   },
 ];

@@ -3046,12 +3046,12 @@ export const UNVERIFIED_NOTES: UnverifiedNote[] = [
     name: 'Lao Mo Mexican (老墨塔可 / Local Taco Stall)',
     status: 'Unregistered Stall or Alternate Name',
     suggestion: 'Not registered under "Lao Mo Mexican" as a permanent storefront; may refer to a food truck or pop-up stall. For verified top-tier tacos in Taipei, visit Pàng Taqueria (Da’an) or Macho Tacos (Yanji St).',
-    searchQueryUrl: 'https://maps.google.com/?q=Pang+Taqueria+Taipei',
+    searchQueryUrl: 'https://maps.google.com/?q=25.0405,121.5528',
   },
   {
     name: 'Yusuan / Bagua Restaurant (Yangmingshan Area)',
     status: 'Mountain View Restaurant Transliteration',
     suggestion: '"Yusuan" / "Bagua" near Yangmingshan likely refers to Grass Mountain Chateau (草山行館) or The Top (屋頂上) / Bagua Night View restaurants along the Chinese Culture University back mountain.',
-    searchQueryUrl: 'https://maps.google.com/?q=陽明山景觀餐廳',
+    searchQueryUrl: 'https://maps.google.com/?q=25.1558,121.5608',
   },
 ];

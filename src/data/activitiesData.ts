@@ -110,7 +110,7 @@ export const TAIWAN_ACTIVITIES: TaiwanActivityItem[] = [
     proTipRu:
       'Филиал 6 Star Foot Massage у станции Taipei City Hall работает до 01:00 ночи и находится всего в 700 метрах от вашего дома в Синьи — идеально зайти перед сном!',
     placeIds: ['six-star-foot-massage', 'my-stay-xinyi-brownies', 'xinyi-district'],
-    googleMapsUrl: 'https://maps.google.com/?q=6+Star+Foot+Massage+Taipei+City+Hall+Xinyi',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0414,121.5661',
     bookingOrOfficialUrl: 'https://www.klook.com/en-US/activity/10064-6-star-foot-massage-taipei/',
   },
   {
@@ -150,7 +150,7 @@ export const TAIWAN_ACTIVITIES: TaiwanActivityItem[] = [
     proTipRu:
       'Как легко найти: спуститесь в подземную торговую улицу Y (Taipei City Mall / 台北地下街) у вокзала Taipei Main Station и идите по коридору до указателя выхода Y16!',
     placeIds: ['taipei-knife-massage', 'haidilao-q-square', 'dihua-street'],
-    googleMapsUrl: 'https://maps.google.com/?q=Taipei+City+Mall+Exit+Y16+Knife+Massage',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0492,121.5152',
     bookingOrOfficialUrl: 'https://www.daoliao.com/',
   },
   {
@@ -190,8 +190,8 @@ export const TAIWAN_ACTIVITIES: TaiwanActivityItem[] = [
     proTipRu:
       'Уютный чайный дом Hermit’s Hut (三徑就荒) находится всего в 6 минутах пешком от вашего дома у Brownies в Синьи (будни 13:00–20:00, выходные 11:00–20:00), а в Kai Men Cha Dang подают потрясающие сеты улунов с авторскими десертами!',
     placeIds: ['hermits-hut', 'kai-men-cha-dang', 'wistaria-tea-house', 'bremen-tea-house'],
-    googleMapsUrl: 'https://maps.google.com/?q=Hermits+Hut+Tea+House+Xinyi+Taipei',
-    bookingOrOfficialUrl: 'https://maps.google.com/?q=Kai+Men+Cha+Dang+Taipei',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0428,121.5624',
+    bookingOrOfficialUrl: 'https://maps.google.com/?q=25.0592,121.5610',
   },
   {
     id: 'maokong-mountain-tea-terrace-night',
@@ -230,7 +230,7 @@ export const TAIWAN_ACTIVITIES: TaiwanActivityItem[] = [
     proTipRu:
       'Важно: по понедельникам канатная дорога закрыта на техобслуживание. Если засидитесь в чайной после 22:00, вниз к метро всю ночь ходят микроавтобусы S10 / Brown 15 и такси!',
     placeIds: ['maokong', 'maokong-camphor-trail-teahouses', 'taipei-zoo'],
-    googleMapsUrl: 'https://maps.google.com/?q=Maokong+Yao+Yue+Teahouse+Taipei',
+    googleMapsUrl: 'https://maps.google.com/?q=24.9675,121.5923',
     bookingOrOfficialUrl: 'https://www.gondola.taipei/',
   },
   {
@@ -269,7 +269,7 @@ export const TAIWAN_ACTIVITIES: TaiwanActivityItem[] = [
     proTipRu:
       'На 2-м этаже чайной фабрики Wang Tea сохранился старинный деревянный чердак, где часто звучит традиционная тайваньская музыка!',
     placeIds: ['dihua-street', 'dadaocheng-wharf'],
-    googleMapsUrl: 'https://maps.google.com/?q=Wang+Tea+Chongqing+North+Road+Taipei',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0575,121.5142',
     bookingOrOfficialUrl: 'https://wangtea.com.tw/',
   },
   {
@@ -309,7 +309,7 @@ export const TAIWAN_ACTIVITIES: TaiwanActivityItem[] = [
     proTipRu:
       'Зал Quan Jia Le (全佳樂釣蝦場) в районе Чжуншань находится всего в 5 минутах пешком от станции метро Xingtian Temple (оранжевая ветка O09) — персонал охотно помогает новичкам настроить удочку!',
     placeIds: ['xin-chao-shrimp-fishing', 'dihua-street'],
-    googleMapsUrl: 'https://maps.google.com/?q=Quan+Jia+Le+Shrimp+Fishing+Zhongshan+Taipei',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0605,121.5332',
     bookingOrOfficialUrl: 'https://www.klook.com/en-US/city/19-taipei-things-to-do/',
   },
   {
@@ -349,7 +349,7 @@ export const TAIWAN_ACTIVITIES: TaiwanActivityItem[] = [
     proTipRu:
       'В декабре и январе (при температуре воздуха +14...+18°C) горячие источники особенно популярны — ваучер в приватную купель (Spring City Resort, Kagaya или Gaia) удобно забронировать заранее на Klook!',
     placeIds: ['beitou-thermal-valley', 'yangmingshan-np'],
-    googleMapsUrl: 'https://maps.google.com/?q=Beitou+Thermal+Valley+Hot+Springs+Taipei',
+    googleMapsUrl: 'https://maps.google.com/?q=25.1376,121.5122',
     bookingOrOfficialUrl: 'https://www.klook.com/en-US/activity/10455-spring-city-resort-hot-spring-taipei/',
   },
   {
@@ -388,7 +388,7 @@ export const TAIWAN_ACTIVITIES: TaiwanActivityItem[] = [
     proTipRu:
       'Даже если вы никогда не играли в маджонг, хозяева игровых столов на рынке Жаохэ с улыбкой помогут найти нужные символы на поле — и почти всегда дарят милый брелок даже за 5 совпадений из 6!',
     placeIds: ['raohe-night-market', 'ximending'],
-    googleMapsUrl: 'https://maps.google.com/?q=Raohe+Street+Night+Market+Taipei',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0509,121.5776',
     bookingOrOfficialUrl: 'https://www.travel.taipei/en/attraction/details/1538',
   },
   {
@@ -427,7 +427,7 @@ export const TAIWAN_ACTIVITIES: TaiwanActivityItem[] = [
     proTipRu:
       'Во многих исторических кофейнях и чайных домах на улице Дихуа гостям в ципао дают скидку 10% на чай и десерты!',
     placeIds: ['dihua-street', 'dadaocheng-wharf'],
-    googleMapsUrl: 'https://maps.google.com/?q=Dihua+Street+Qipao+Rental+Taipei',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0575,121.5097',
     bookingOrOfficialUrl: 'https://www.klook.com/en-US/activity/15772-dadaocheng-qipao-rental-experience-taipei/',
   },
   {
@@ -467,7 +467,7 @@ export const TAIWAN_ACTIVITIES: TaiwanActivityItem[] = [
     proTipRu:
       'Филиал Chun Shui Tang в ТЦ Shin Kong Mitsukoshi A9 находится всего в 10 минутах пешком от вашего дома у Brownies в Синьи!',
     placeIds: ['chun-shui-tang-xinyi', 'chiate-bakery-pineapple', 'my-stay-xinyi-brownies'],
-    googleMapsUrl: 'https://maps.google.com/?q=Chun+Shui+Tang+Shin+Kong+Mitsukoshi+A9+Taipei',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0359,121.5673',
     bookingOrOfficialUrl: 'https://www.klook.com/en-US/activity/16873-chun-shui-tang-diy-tea-experience-taichung/',
   },
   {
@@ -507,7 +507,7 @@ export const TAIWAN_ACTIVITIES: TaiwanActivityItem[] = [
     proTipRu:
       'Так как выдутое стекло остывает в печи всю ночь, запишитесь на стеклодувный мастер-класс в первые дни поездки, чтобы спокойно забрать свой бокал на следующий день!',
     placeIds: ['songshan-cultural-park', 'my-stay-xinyi-brownies', 'brownies-xinyi'],
-    googleMapsUrl: 'https://maps.google.com/?q=Eslite+Spectrum+Songyan+Store+Taipei',
+    googleMapsUrl: 'https://maps.google.com/?q=25.0440,121.5612',
     bookingOrOfficialUrl: 'https://www.klook.com/en-US/activity/13917-choccy-metal-jewelry-making-class-taipei/',
   },
 ];
